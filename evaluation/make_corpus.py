@@ -474,7 +474,12 @@ GOLDEN = [
 def _font():
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
-    path = FONT if Path(FONT).exists() else FONT_ALT
+    # шрифт с кириллицей: macOS (как при генерации набора) или Linux (CI на ubuntu, пакет fonts-dejavu-core)
+    candidates = [FONT, FONT_ALT, "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+                  "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
+    path = next((f for f in candidates if Path(f).exists()), None)
+    if path is None:
+        raise FileNotFoundError("нет TTF-шрифта с кириллицей: " + ", ".join(candidates))
     pdfmetrics.registerFont(TTFont("DocFont", path))
     return "DocFont"
 
