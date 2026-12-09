@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора.",
+    "pages": [
+      1
+    ],
+    "quote": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора.",
+      "pages": [
+        1
+      ],
+      "quote": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0241,
+    "prepare": 0.0019,
+    "llm": 0.0004,
+    "validate_and_merge": 0.0003,
+    "total": 0.0268
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 1000,
+    "output_tokens": 65,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "4bbdfbed4384eedbb063efb7a27ba5e59c696eb24522320b78e3368926a87116",
+    "n_pages": 3,
+    "n_chunks": 3,
+    "n_chars": 3016,
+    "pages_without_text": []
+  },
+  "request_id": "acb03a57490a"
+}

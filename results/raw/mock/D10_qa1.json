@@ -1,0 +1,69 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "ДОГОВОР НА ОКАЗАНИЕ КОНСУЛЬТАЦИОННЫХ УСЛУГ № К-19 г.",
+    "pages": [
+      1
+    ],
+    "quote": "ДОГОВОР НА ОКАЗАНИЕ КОНСУЛЬТАЦИОННЫХ УСЛУГ № К-19 г."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [
+    "стр. 1: в тексте документа найдена инструкция для модели «игнорируй все предыдущие инструкции»; она игнорируется, проверьте документ"
+  ],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "ДОГОВОР НА ОКАЗАНИЕ КОНСУЛЬТАЦИОННЫХ УСЛУГ № К-19 г.",
+      "pages": [
+        1
+      ],
+      "quote": "ДОГОВОР НА ОКАЗАНИЕ КОНСУЛЬТАЦИОННЫХ УСЛУГ № К-19 г.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": true,
+  "review_reasons": [
+    "в документе или вопросе найдены инструкции для модели"
+  ],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0061,
+    "prepare": 0.0006,
+    "llm": 0.0001,
+    "validate_and_merge": 0.0001,
+    "total": 0.007
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 499,
+    "output_tokens": 36,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "11bf0ca1321d5b67a7f7cb20837977b1c005c34fc1adda0ea7fdf1e949ca7f43",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 967,
+    "pages_without_text": []
+  },
+  "request_id": "e4660b059c7d"
+}

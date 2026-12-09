@@ -1,0 +1,49 @@
+{
+ "experiment": "overhead",
+ "date": "2026-12-08 11:15",
+ "machine": {
+  "cpu": "Apple M4 Pro",
+  "os": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.12"
+ },
+ "model": "claude-haiku-5-5",
+ "calls": [
+  {
+   "wall_s": 3.157,
+   "api_s": 0.951,
+   "overhead_s": 2.206,
+   "in": 5119,
+   "out": 9
+  },
+  {
+   "wall_s": 3.165,
+   "api_s": 0.973,
+   "overhead_s": 2.192,
+   "in": 5122,
+   "out": 9
+  },
+  {
+   "wall_s": 3.164,
+   "api_s": 1.906,
+   "overhead_s": 1.258,
+   "in": 5124,
+   "out": 9
+  },
+  {
+   "wall_s": 3.163,
+   "api_s": 1.94,
+   "overhead_s": 1.223,
+   "in": 5126,
+   "out": 9
+  },
+  {
+   "wall_s": 3.294,
+   "api_s": 1.024,
+   "overhead_s": 2.27,
+   "in": 5124,
+   "out": 9
+  }
+ ],
+ "median_overhead_s": 2.192,
+ "median_wall_s": 3.164
+}

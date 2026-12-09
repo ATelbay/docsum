@@ -1,0 +1,62 @@
+{
+  "status": "needs_manual_review",
+  "result": null,
+  "errors": [
+    "ответ без ссылки на существующую страницу"
+  ],
+  "attempts": 2,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [],
+  "review_required": true,
+  "review_reasons": [
+    "ответ модели не прошёл автоматическую проверку"
+  ],
+  "draft": {
+    "answer": "Штраф за разглашение персональных данных клиентов в документе не найден. Предусмотрен штраф 50 000 тенге за нарушение срока реагирования на критический сбой, а за просрочку оплаты — пеня.",
+    "pages": [],
+    "quote": ""
+  },
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.0",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "aee5fc713f73",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0305,
+    "prepare": 0.0027,
+    "llm": 7.0856,
+    "validate_and_merge": 0.0012,
+    "total": 7.12
+  },
+  "usage": {
+    "llm_calls": 2,
+    "input_tokens": 14203,
+    "output_tokens": 231,
+    "api_retries": 0,
+    "cost_usd": 0.001536,
+    "cost_api_usd": 0.00051
+  },
+  "rejected_attempts": [
+    [
+      "ответ без ссылки на существующую страницу"
+    ],
+    [
+      "ответ без ссылки на существующую страницу"
+    ]
+  ],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "4bbdfbed4384eedbb063efb7a27ba5e59c696eb24522320b78e3368926a87116",
+    "n_pages": 3,
+    "n_chunks": 3,
+    "n_chars": 3016,
+    "pages_without_text": []
+  },
+  "request_id": "39bd5e2dc926"
+}

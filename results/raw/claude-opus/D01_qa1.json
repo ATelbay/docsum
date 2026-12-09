@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Аванс составляет 30% стоимости услуг и перечисляется Заказчиком в течение 10 рабочих дней с даты подписания договора.",
+    "pages": [
+      1
+    ],
+    "quote": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Аванс составляет 30% стоимости услуг и перечисляется Заказчиком в течение 10 рабочих дней с даты подписания договора.",
+      "pages": [
+        1
+      ],
+      "quote": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-opus-5-5"
+  },
+  "timings": {
+    "extract": 0.0206,
+    "prepare": 0.002,
+    "llm": 3.6594,
+    "validate_and_merge": 0.0005,
+    "total": 3.6827
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 7058,
+    "output_tokens": 119,
+    "api_retries": 0,
+    "cost_usd": 0.030612,
+    "cost_api_usd": 0.010204
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "4bbdfbed4384eedbb063efb7a27ba5e59c696eb24522320b78e3368926a87116",
+    "n_pages": 3,
+    "n_chunks": 3,
+    "n_chars": 3016,
+    "pages_without_text": []
+  },
+  "request_id": "b309582cf4a9"
+}

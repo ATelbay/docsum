@@ -1,0 +1,51 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "не найдено",
+    "pages": [],
+    "quote": ""
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.0",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "aee5fc713f73",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.036,
+    "prepare": 0.0008,
+    "llm": 3.5333,
+    "validate_and_merge": 0.0002,
+    "total": 3.5706
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6060,
+    "output_tokens": 101,
+    "api_retries": 0,
+    "cost_usd": 0.000656,
+    "cost_api_usd": 0.000144
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "71c0155ee18f3f926f4dd9f1e6abe42709f04ce561955d7927d183c1d9e80046",
+    "n_pages": 2,
+    "n_chunks": 2,
+    "n_chars": 1326,
+    "pages_without_text": []
+  },
+  "request_id": "78002c2253b3"
+}

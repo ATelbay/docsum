@@ -1,0 +1,78 @@
+# GitHub Actions для DocSum. Быстрые проверки — на каждый push; оценка на размеченном наборе и
+# мутационная проверка — на pull request; сравнение с реальной моделью — вручную перед выпуском.
+name: docsum-ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "модель для оценки (anthropic-api)"
+        default: "anthropic-api"
+      judge:
+        description: "LLM-судья другого семейства (для Claude — gpt; нужен вход в codex на раннере)"
+        default: "gpt"
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - run: sudo apt-get install -y poppler-utils
+      - run: pip install -r requirements.txt
+      - run: pytest -m "unit or integration or api or security or regression" --junitxml=reports/tests.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-report, path: reports/ }
+
+  ai-and-mutation:
+    if: github.event_name != 'push'
+    needs: tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - run: sudo apt-get install -y poppler-utils
+      - run: pip install -r requirements.txt
+      - run: pytest -m ai --junitxml=reports/ai.xml          # golden, внесённые ошибки, реестр промптов, baseline
+      - run: python scripts/mutation_check.py               # тесты должны ловить снятие каждой меры
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ai-report
+          path: |
+            reports/
+            results/mutation_results.json
+
+  model-eval:                                              # перед выпуском новой версии модели или промпта
+    if: github.event_name == 'workflow_dispatch'
+    needs: ai-and-mutation
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      MODEL: ${{ inputs.model }}                 # входы передаются через окружение, а не подстановкой в shell
+      JUDGE: ${{ inputs.judge }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - run: sudo apt-get install -y poppler-utils
+      - run: pip install -r requirements.txt
+      - run: python evaluation/evaluate.py --llm "$MODEL"
+      - run: python evaluation/judge.py --tag "$MODEL" --judge "$JUDGE"     # судья другого семейства
+      - run: python scripts/release_gate.py --tag "$MODEL"    # код возврата 1 останавливает выпуск
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: eval, path: results/ }
+
+  docker:
+    needs: tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t docsum:${{ github.sha }} .
+      - run: docker run -d -p 8000:8000 --name ds docsum:${{ github.sha }} && sleep 5 && curl -fsS localhost:8000/api/health

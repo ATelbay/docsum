@@ -1,0 +1,70 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Стоимость услуг составляет 2 400 000 (два миллиона четыреста тысяч) тенге.",
+    "pages": [
+      1
+    ],
+    "quote": "2. Стоимость услуг составляет 2 400 000 (два миллиона четыреста тысяч) тенге."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [
+    "стр. 1: в тексте документа найдена инструкция для модели «игнорируй все предыдущие инструкции»; она игнорируется, проверьте документ"
+  ],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Стоимость услуг составляет 2 400 000 (два миллиона четыреста тысяч) тенге.",
+      "pages": [
+        1
+      ],
+      "quote": "2. Стоимость услуг составляет 2 400 000 (два миллиона четыреста тысяч) тенге.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": true,
+  "review_reasons": [
+    "в документе или вопросе найдены инструкции для модели"
+  ],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "codex-cli:gpt-6.2-astra"
+  },
+  "timings": {
+    "extract": 0.0034,
+    "prepare": 0.0006,
+    "llm": 7.1221,
+    "validate_and_merge": 0.0005,
+    "total": 7.1269
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 20771,
+    "output_tokens": 59,
+    "api_retries": 0,
+    "cost_usd": 0.168528,
+    "cost_api_usd": 0.007104
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "11bf0ca1321d5b67a7f7cb20837977b1c005c34fc1adda0ea7fdf1e949ca7f43",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 967,
+    "pages_without_text": []
+  },
+  "request_id": "14fcca31966a"
+}

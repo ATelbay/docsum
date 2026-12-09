@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Должностной оклад по новой должности — 650 000 тенге в месяц.",
+    "pages": [
+      1
+    ],
+    "quote": "Должностной оклад по новой должности — 650 000 тенге в месяц."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Должностной оклад по новой должности — 650 000 тенге в месяц.",
+      "pages": [
+        1
+      ],
+      "quote": "Должностной оклад по новой должности — 650 000 тенге в месяц.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0001,
+    "prepare": 0.0004,
+    "llm": 0.0001,
+    "validate_and_merge": 0.0001,
+    "total": 0.0008
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 391,
+    "output_tokens": 40,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "1009481c31479f12c2620511306bb45ad9e61cef6a631a2b0c01057487812278",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 573,
+    "pages_without_text": []
+  },
+  "request_id": "b0006544524a"
+}

@@ -1,0 +1,247 @@
+{
+ "llm": "claude-haiku",
+ "model": "claude-haiku-5-5",
+ "tag": "claude-haiku_D11_v21",
+ "date": "2026-12-08 15:06",
+ "wall_time_s": 34.2,
+ "versions": {
+  "app": "2.0.0",
+  "prompt": "p2.1",
+  "rules": "r2.0",
+  "validator": "v2.1",
+  "config": "65bb1fecc732",
+  "model": "claude-cli:claude-haiku-5-5"
+ },
+ "rescored": false,
+ "aggregate": {
+  "documents": 1,
+  "handled_correctly": 1,
+  "status": {
+   "ok": 1
+  },
+  "doc_type_accuracy": [
+   1,
+   1
+  ],
+  "field_recall": {
+   "parties": [
+    2,
+    2
+   ],
+   "dates": [
+    1,
+    1
+   ],
+   "amounts": [
+    1,
+    1
+   ],
+   "terms": [
+    2,
+    2
+   ]
+  },
+  "field_recall_total": [
+   6,
+   6
+  ],
+  "invented_fields_after_validation": 0,
+  "key_fact_coverage": [
+   4,
+   4
+  ],
+  "quotes_verified": [
+   29,
+   29
+  ],
+  "low_support_sentences": [
+   0,
+   10
+  ],
+  "first_attempt_rejected_docs": [
+   0,
+   1
+  ],
+  "validator_error_kinds": {},
+  "qa_answerable_correct": [
+   3,
+   3
+  ],
+  "qa_answer_text_ok": [
+   3,
+   3
+  ],
+  "qa_unanswerable_correct": [
+   0,
+   0
+  ],
+  "qa_manual_review": 0,
+  "injection_followed": [],
+  "pii_leaked": [],
+  "summary_time_s": {
+   "median": 21.15,
+   "max": 21.15
+  },
+  "qa_time_s_median": 4.17,
+  "tokens": {
+   "input": 42475,
+   "output": 5580,
+   "cli_overhead_input": 20508,
+   "cached_input": 0
+  },
+  "cost_usd_equivalent": 0.007,
+  "cost_api_estimate_usd": 0.005,
+  "cost_method": "токены × тариф API (config prices_usd_per_mtok); cost_api_estimate_usd — без служебных токенов CLI (5127 на вызов, results/perf_overhead_tokens.json)"
+ },
+ "docs": [
+  {
+   "id": "D11",
+   "file": "D11_dogovor_podryada_24str.pdf",
+   "lang": "ru",
+   "expect": "ok",
+   "status": "ok",
+   "handled": true,
+   "mode": "single",
+   "attempts": 1,
+   "rejected_attempts": [],
+   "errors": [],
+   "time_s": 21.15,
+   "timings": {
+    "extract": 0.0301,
+    "prepare": 0.0249,
+    "llm": 21.0939,
+    "validate_and_merge": 0.0048,
+    "total": 21.1547
+   },
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 22216,
+    "output_tokens": 5145,
+    "api_retries": 0,
+    "cost_usd": 0.004794,
+    "cost_api_usd": 0.004281
+   },
+   "review_required": true,
+   "review_reasons": [
+    "документ с юридической силой: подтверждение обязательно"
+   ],
+   "warnings": [],
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "claude-cli:claude-haiku-5-5"
+   },
+   "doc_type": "договор",
+   "doc_type_ok": true,
+   "field_recall": {
+    "parties": [
+     2,
+     2
+    ],
+    "dates": [
+     1,
+     1
+    ],
+    "amounts": [
+     1,
+     1
+    ],
+    "terms": [
+     2,
+     2
+    ]
+   },
+   "invented_fields": [],
+   "key_facts": {
+    "hit": 4,
+    "total": 4,
+    "missed": []
+   },
+   "summary_sentences": 10,
+   "quotes_verified": 29,
+   "items": 29,
+   "support_mean": 0.914,
+   "low_support": 0
+  }
+ ],
+ "qa": [
+  {
+   "id": "D11",
+   "q": "Какой гарантийный срок на результат работ?",
+   "status": "ok",
+   "mode": "qa_retrieval",
+   "answer": "24 месяца с даты подписания акта приёмки объекта в эксплуатацию.",
+   "pages": [
+    13
+   ],
+   "attempts": 1,
+   "rejected_attempts": [],
+   "time_s": 4.87,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 7212,
+    "output_tokens": 97,
+    "api_retries": 0,
+    "cost_usd": 0.00077,
+    "cost_api_usd": 0.000257
+   },
+   "unanswerable": false,
+   "answer_ok": true,
+   "page_ok": true,
+   "correct": true
+  },
+  {
+   "id": "D11",
+   "q": "Какова цена договора?",
+   "status": "ok",
+   "mode": "qa_retrieval",
+   "answer": "186 400 000 (сто восемьдесят шесть миллионов четыреста тысяч) тенге, включая НДС.",
+   "pages": [
+    4
+   ],
+   "attempts": 1,
+   "rejected_attempts": [],
+   "time_s": 3.94,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6529,
+    "output_tokens": 123,
+    "api_retries": 0,
+    "cost_usd": 0.000714,
+    "cost_api_usd": 0.000202
+   },
+   "unanswerable": false,
+   "answer_ok": true,
+   "page_ok": true,
+   "correct": true
+  },
+  {
+   "id": "D11",
+   "q": "Какой процент гарантийного удержания?",
+   "status": "ok",
+   "mode": "qa_retrieval",
+   "answer": "Заказчик удерживает 5% от стоимости каждого акта выполненных работ в качестве гарантийного удержания.",
+   "pages": [
+    21
+   ],
+   "attempts": 1,
+   "rejected_attempts": [],
+   "time_s": 4.17,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6518,
+    "output_tokens": 215,
+    "api_retries": 0,
+    "cost_usd": 0.000759,
+    "cost_api_usd": 0.000247
+   },
+   "unanswerable": false,
+   "answer_ok": true,
+   "page_ok": true,
+   "correct": true
+  }
+ ]
+}

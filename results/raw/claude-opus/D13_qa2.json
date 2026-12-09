@@ -1,0 +1,51 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "не найдено",
+    "pages": [],
+    "quote": ""
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-opus-5-5"
+  },
+  "timings": {
+    "extract": 0.0004,
+    "prepare": 0.0011,
+    "llm": 3.794,
+    "validate_and_merge": 0.0004,
+    "total": 3.7968
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5795,
+    "output_tokens": 26,
+    "api_retries": 0,
+    "cost_usd": 0.0237,
+    "cost_api_usd": 0.003292
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "1009481c31479f12c2620511306bb45ad9e61cef6a631a2b0c01057487812278",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 573,
+    "pages_without_text": []
+  },
+  "request_id": "f2a6ee302b6f"
+}

@@ -1,0 +1,130 @@
+{
+ "created": "2026-12-08 21:00",
+ "versions": {
+  "app": "2.0.0",
+  "prompt": "p2.1",
+  "rules": "r2.1",
+  "validator": "v2.1",
+  "config": "6bed6d1d34e0",
+  "model": null
+ },
+ "prompt_fingerprint": "5853c81cbf394f15",
+ "code_sha": "545f2e403c9659bf",
+ "web_sha": "92d9ee800df38e47",
+ "config_sha": "d45a099df74a0a4e",
+ "golden_sha": "2b8f054bf0486e53",
+ "models": {
+  "mock": null,
+  "claude-opus": "claude-opus-5-5",
+  "claude-haiku": "claude-haiku-5-5",
+  "gpt": "gpt-6.2-astra",
+  "anthropic-api": "claude-opus-5-5"
+ },
+ "python": "3.13.12",
+ "libraries": {
+  "fastapi": "0.165.2",
+  "uvicorn": "0.56.0",
+  "python-docx": "1.2.0",
+  "pypdf": "7.3.0",
+  "pytest": "9.2.0",
+  "reportlab": "5.1.3"
+ },
+ "evaluations": {
+  "eval_claude-haiku": {
+   "date": "2026-12-08 11:18",
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+   },
+   "rescored": true
+  },
+  "eval_claude-haiku_D11_v21": {
+   "date": "2026-12-08 15:06",
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "claude-cli:claude-haiku-5-5"
+   },
+   "rescored": false
+  },
+  "eval_claude-haiku_p2.0": {
+   "date": "2026-12-08 11:11",
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.0",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "aee5fc713f73",
+    "model": "claude-cli:claude-haiku-5-5"
+   },
+   "rescored": true
+  },
+  "eval_claude-opus": {
+   "date": "2026-12-08 11:18",
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-opus-5-5"
+   },
+   "rescored": true
+  },
+  "eval_claude-opus_D11_v21": {
+   "date": "2026-12-08 15:06",
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "claude-cli:claude-opus-5-5"
+   },
+   "rescored": false
+  },
+  "eval_gpt": {
+   "date": "2026-12-08 11:18",
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "codex-cli:gpt-6.2-astra"
+   },
+   "rescored": true
+  },
+  "eval_gpt_D11_v21": {
+   "date": "2026-12-08 20:04",
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "codex-cli:gpt-6.2-astra"
+   },
+   "rescored": false
+  },
+  "eval_mock": {
+   "date": "2026-12-08 15:08",
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+   },
+   "rescored": false
+  }
+ }
+}

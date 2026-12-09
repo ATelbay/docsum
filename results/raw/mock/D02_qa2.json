@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "ДОГОВОР ПОСТАВКИ № П-114 г.",
+    "pages": [
+      1
+    ],
+    "quote": "ДОГОВОР ПОСТАВКИ № П-114 г."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "ДОГОВОР ПОСТАВКИ № П-114 г.",
+      "pages": [
+        1
+      ],
+      "quote": "ДОГОВОР ПОСТАВКИ № П-114 г.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0082,
+    "prepare": 0.001,
+    "llm": 0.0002,
+    "validate_and_merge": 0.0001,
+    "total": 0.0095
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 580,
+    "output_tokens": 23,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "92533f988cb3ee4459099b1dd18857bb51fe69fa5cd96345d3db394129932343",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 1292,
+    "pages_without_text": []
+  },
+  "request_id": "cf9b4f7eec7a"
+}

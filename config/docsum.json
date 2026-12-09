@@ -1,0 +1,74 @@
+{
+  "app_version": "2.0.0",
+  "prompt_version": "p2.1",
+  "rules_version": "r2.1",
+  "validator_version": "v2.1",
+
+  "chunking": {"max_chars": 1500, "chars_per_page": 3000},
+
+  "limits": {
+    "max_file_mb": 10,
+    "max_pages": 100,
+    "max_chars": 300000,
+    "max_docx_uncompressed_mb": 50,
+    "max_question_chars": 500,
+    "allowed_extensions": [".pdf", ".docx", ".txt"]
+  },
+
+  "llm": {
+    "default": "mock",
+    "timeout_s": 240,
+    "retries": 3,
+    "validation_retries": 1,
+    "models": {
+      "mock":         {"provider": "mock"},
+      "claude-opus":  {"provider": "claude-cli", "model": "claude-opus-5-5", "effort": "low"},
+      "claude-haiku": {"provider": "claude-cli", "model": "claude-haiku-5-5", "effort": "low"},
+      "gpt":          {"provider": "codex-cli",  "model": "gpt-6.2-astra",   "effort": "low"},
+      "anthropic-api": {"provider": "anthropic-api", "model": "claude-opus-5-5"}
+    }
+  },
+
+  "prices_usd_per_mtok": {
+    "_source": "$ за 1 млн токенов, сверено 08.12.2026: Claude API (таблица моделей Anthropic от 03.11.2026: вход и выход; чтение кэша у Opus 5.5 — $0,20 по таблице, у Haiku 5.5 — 0,1 цены входа; запись в кэш — 1,25 цены входа), OpenAI API, тариф Standard (developers.openai.com/api/docs/pricing). long — цены для запроса, вход которого больше above_input_tokens",
+    "claude-opus-5-5":  {"input": 4.0,  "output": 20.0, "cached_input": 0.20, "cache_write": 5.0},
+    "claude-haiku-5-5": {"input": 0.10, "output": 0.50, "cached_input": 0.01, "cache_write": 0.125,
+                         "long": {"above_input_tokens": 100000, "input": 0.50, "output": 2.50, "cached_input": 0.05}},
+    "gpt-6.2-astra":    {"input": 8.0,  "output": 40.0, "cached_input": 0.40,
+                         "long": {"above_input_tokens": 272000, "input": 16.0, "output": 60.0, "cached_input": 0.80}}
+  },
+
+  "summary": {"sentences": 7, "map_reduce_threshold_chars": 150000, "part_chars": 20000, "map_workers": 3},
+  "qa": {"top_k": 4, "full_doc_below_chars": 12000},
+
+  "review": {
+    "mandatory_doc_types": ["договор", "contract"],
+    "low_support_threshold": 0.5,
+    "uncertain_triggers_review": false
+  },
+
+  "cache": {"enabled": true, "capacity": 256, "ttl_s": 86400},
+
+  "api": {
+    "workers": 2,
+    "rate_limit_per_minute": 20,
+    "daily_token_budget": 3000000
+  },
+
+  "monitoring": {
+    "log_path": "logs/requests.jsonl",
+    "thresholds": {
+      "p95_latency_s": 60,
+      "error_rate": 0.05,
+      "manual_review_rate": 0.25,
+      "injection_warning_rate": 0.10,
+      "first_attempt_reject_rate": 0.20
+    }
+  },
+
+  "users": {
+    "demo-alice":  {"name": "alice",  "role": "manager"},
+    "demo-bob":    {"name": "bob",    "role": "manager"},
+    "demo-lawyer": {"name": "lawyer", "role": "reviewer"}
+  }
+}

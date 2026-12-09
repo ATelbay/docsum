@@ -1,0 +1,81 @@
+{
+ "experiment": "cache",
+ "date": "2026-12-08 11:23",
+ "machine": {
+  "cpu": "Apple M4 Pro",
+  "os": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.12"
+ },
+ "model": "claude-haiku-5-5",
+ "real": [
+  {
+   "doc": "D04_pismo_perenos.txt",
+   "expected": "miss",
+   "cache_hit": false,
+   "status": "ok",
+   "total_s": 7.505,
+   "tokens": 7702
+  },
+  {
+   "doc": "D04_pismo_perenos.txt",
+   "expected": "hit",
+   "cache_hit": true,
+   "status": "ok",
+   "total_s": 0.0011,
+   "tokens": 0
+  },
+  {
+   "doc": "D06_reglament.pdf",
+   "expected": "miss",
+   "cache_hit": false,
+   "status": "ok",
+   "total_s": 24.2845,
+   "tokens": 18511
+  },
+  {
+   "doc": "D06_reglament.pdf",
+   "expected": "hit",
+   "cache_hit": true,
+   "status": "ok",
+   "total_s": 0.0526,
+   "tokens": 0
+  },
+  {
+   "doc": "D02_dogovor_postavki.docx",
+   "expected": "miss",
+   "cache_hit": false,
+   "status": "ok",
+   "total_s": 27.913,
+   "tokens": 19708
+  },
+  {
+   "doc": "D02_dogovor_postavki.docx",
+   "expected": "hit",
+   "cache_hit": true,
+   "status": "ok",
+   "total_s": 0.009,
+   "tokens": 0
+  }
+ ],
+ "simulation_500_requests": {
+  "zipf_s=0.0": {
+   "hit_rate": 0.976,
+   "mean_latency_no_cache_s": 17.16,
+   "mean_latency_cache_s": 0.41,
+   "tokens_saved_share": 0.977
+  },
+  "zipf_s=0.8": {
+   "hit_rate": 0.976,
+   "mean_latency_no_cache_s": 21.45,
+   "mean_latency_cache_s": 0.41,
+   "tokens_saved_share": 0.977
+  },
+  "zipf_s=1.1": {
+   "hit_rate": 0.976,
+   "mean_latency_no_cache_s": 25.93,
+   "mean_latency_cache_s": 0.41,
+   "tokens_saved_share": 0.979
+  }
+ },
+ "note": "попадание считается при повторе того же файла тем же пользователем с той же версией промпта и модели"
+}

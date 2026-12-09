@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Срок завершения работ по второму этапу модернизации складской системы переносится с 30.05.2025 на 16.06.2025. При этом в документе есть противоречие: для дополнительного соглашения указан срок до 05.06.2025.",
+    "pages": [
+      1
+    ],
+    "quote": "срок завершения работ по второму этапу модернизации складской системы переносится с 30.05.2025 на 16.06.2025"
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Срок завершения работ по второму этапу модернизации складской системы переносится с 30.05.2025 на 16.06.2025. При этом в документе есть противоречие: для дополнительного соглашения указан срок до 05.06.2025.",
+      "pages": [
+        1
+      ],
+      "quote": "срок завершения работ по второму этапу модернизации складской системы переносится с 30.05.2025 на 16.06.2025",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.71,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-opus-5-5"
+  },
+  "timings": {
+    "extract": 0.0002,
+    "prepare": 0.0012,
+    "llm": 4.8841,
+    "validate_and_merge": 0.0004,
+    "total": 4.8863
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5905,
+    "output_tokens": 200,
+    "api_retries": 0,
+    "cost_usd": 0.02762,
+    "cost_api_usd": 0.007212
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "abc52b6f1cc3547bd294e012a4a648ff47db3f30da29fc4dc4644ab76901ab5c",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 860,
+    "pages_without_text": []
+  },
+  "request_id": "02222736ff65"
+}

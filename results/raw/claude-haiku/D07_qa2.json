@@ -1,0 +1,68 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "60 days written notice (уведомление за 60 дней в письменной форме), которое может направить любая из сторон.",
+    "pages": [
+      2
+    ],
+    "quote": "Either party may terminate this Agreement by giving 60 days written notice to the other party."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "60 days written notice (уведомление за 60 дней в письменной форме), которое может направить любая из сторон.",
+      "pages": [
+        2
+      ],
+      "quote": "Either party may terminate this Agreement by giving 60 days written notice to the other party.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 0.25,
+      "low_support": true
+    }
+  ],
+  "review_required": true,
+  "review_reasons": [
+    "есть утверждения с низкой опорой на текст источника"
+  ],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0327,
+    "prepare": 0.0007,
+    "llm": 3.2376,
+    "validate_and_merge": 0.0003,
+    "total": 3.2716
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6093,
+    "output_tokens": 85,
+    "api_retries": 0,
+    "cost_usd": 0.000652,
+    "cost_api_usd": 0.000139
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "71c0155ee18f3f926f4dd9f1e6abe42709f04ce561955d7927d183c1d9e80046",
+    "n_pages": 2,
+    "n_chunks": 2,
+    "n_chars": 1326,
+    "pages_without_text": []
+  },
+  "request_id": "163d946d94d6"
+}

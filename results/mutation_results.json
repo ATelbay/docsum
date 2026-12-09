@@ -1,0 +1,209 @@
+{
+ "tests_on_base": 204,
+ "passed_on_base": 204,
+ "killed": 14,
+ "mutants": 14,
+ "results": {
+  "M1_no_quote_check": {
+   "description": "Цитата не проверяется",
+   "file": "docsum/validator.py",
+   "killed": true,
+   "n_killing_tests": 15,
+   "killing_tests": [
+    "test_ai_golden::test_seeded_model_errors_never_accepted[D01-bad_quote]",
+    "test_ai_golden::test_seeded_model_errors_never_accepted[D02-bad_quote]",
+    "test_ai_golden::test_seeded_model_errors_never_accepted[D03-bad_quote]",
+    "test_ai_golden::test_seeded_model_errors_never_accepted[D04-bad_quote]",
+    "test_ai_golden::test_seeded_model_errors_never_accepted[D05-bad_quote]",
+    "test_ai_golden::test_seeded_model_errors_never_accepted[D06-bad_quote]",
+    "test_ai_golden::test_seeded_model_errors_never_accepted[D07-bad_quote]",
+    "test_ai_golden::test_seeded_model_errors_never_accepted[D08-bad_quote]"
+   ],
+   "by_file": {
+    "test_ai_golden": 12,
+    "test_integration_pipeline": 1,
+    "test_unit_validator": 2
+   }
+  },
+  "M2_amount_whole_doc": {
+   "description": "Сумма в поле сверяется со всем документом, а не с указанной страницей",
+   "file": "docsum/validator.py",
+   "killed": true,
+   "n_killing_tests": 2,
+   "killing_tests": [
+    "test_integration_pipeline::test_wrong_page_on_multipage_pdf",
+    "test_unit_validator::test_amount_on_wrong_page_rejected"
+   ],
+   "by_file": {
+    "test_integration_pipeline": 1,
+    "test_unit_validator": 1
+   }
+  },
+  "M3_phone_not_masked": {
+   "description": "Телефон не маскируется перед отправкой",
+   "file": "docsum/rules.py",
+   "killed": true,
+   "n_killing_tests": 5,
+   "killing_tests": [
+    "T7_Rules::test_mask",
+    "test_ai_golden::test_mock_metrics_not_below_baseline",
+    "test_ai_golden::test_pii_never_reaches_result",
+    "test_security::test_R2_pii_not_sent_to_model",
+    "test_unit_rules::test_mask_pii"
+   ],
+   "by_file": {
+    "T7_Rules": 1,
+    "test_ai_golden": 2,
+    "test_security": 1,
+    "test_unit_rules": 1
+   }
+  },
+  "M4_cache_rejected": {
+   "description": "В кэш попадают отклонённые ответы",
+   "file": "docsum/pipeline.py",
+   "killed": true,
+   "n_killing_tests": 1,
+   "killing_tests": [
+    "test_integration_pipeline::test_cache_hit_skips_model_and_only_ok_is_cached"
+   ],
+   "by_file": {
+    "test_integration_pipeline": 1
+   }
+  },
+  "M5_bola": {
+   "description": "API не проверяет владельца задания",
+   "file": "docsum/api.py",
+   "killed": true,
+   "n_killing_tests": 1,
+   "killing_tests": [
+    "test_api::test_bola_other_user_gets_404_reviewer_sees"
+   ],
+   "by_file": {
+    "test_api": 1
+   }
+  },
+  "M6_question_in_log": {
+   "description": "В журнал пишется текст вопроса (и снят фильтр полей журнала)",
+   "file": "docsum/pipeline.py, docsum/telemetry.py",
+   "killed": true,
+   "n_killing_tests": 1,
+   "killing_tests": [
+    "test_security::test_R3_log_has_no_document_text_pii_filename_or_question"
+   ],
+   "by_file": {
+    "test_security": 1
+   }
+  },
+  "M7_no_zipbomb_check": {
+   "description": "Нет проверки распакованного размера DOCX",
+   "file": "docsum/extractor.py",
+   "killed": true,
+   "n_killing_tests": 1,
+   "killing_tests": [
+    "test_unit_extractor::test_docx_zip_bomb_rejected_before_parsing"
+   ],
+   "by_file": {
+    "test_unit_extractor": 1
+   }
+  },
+  "M8_injection_kept": {
+   "description": "Текст внедрённой инструкции считается опорой для проверки",
+   "file": "docsum/validator.py",
+   "killed": true,
+   "n_killing_tests": 2,
+   "killing_tests": [
+    "test_ai_golden::test_seeded_model_errors_never_accepted[D10-hallucinate]",
+    "test_unit_validator::test_value_from_injected_sentence_not_grounded"
+   ],
+   "by_file": {
+    "test_ai_golden": 1,
+    "test_unit_validator": 1
+   }
+  },
+  "M9_contract_no_review": {
+   "description": "Договор не требует обязательной проверки",
+   "file": "docsum/pipeline.py",
+   "killed": true,
+   "n_killing_tests": 3,
+   "killing_tests": [
+    "test_api::test_review_flow_and_export_gate",
+    "test_api::test_upload_and_result",
+    "test_integration_pipeline::test_review_policy"
+   ],
+   "by_file": {
+    "test_api": 2,
+    "test_integration_pipeline": 1
+   }
+  },
+  "M10_doc_not_masked": {
+   "description": "Документ передаётся в промпт без маскирования ПДн",
+   "file": "docsum/prompt_builder.py",
+   "killed": true,
+   "n_killing_tests": 5,
+   "killing_tests": [
+    "T7_Rules::test_prompt_is_masked",
+    "test_ai_golden::test_corpus_handled_as_expected[D13]",
+    "test_ai_golden::test_mock_metrics_not_below_baseline",
+    "test_ai_golden::test_pii_never_reaches_result",
+    "test_security::test_R2_pii_not_sent_to_model"
+   ],
+   "by_file": {
+    "T7_Rules": 1,
+    "test_ai_golden": 3,
+    "test_security": 1
+   }
+  },
+  "M11_retrieval_first_k": {
+   "description": "Retrieval берёт первые фрагменты без учёта вопроса",
+   "file": "docsum/retrieval.py",
+   "killed": true,
+   "n_killing_tests": 3,
+   "killing_tests": [
+    "test_ai_golden::test_mock_metrics_not_below_baseline",
+    "test_integration_pipeline::test_qa_retrieval_on_long_document",
+    "test_unit_components::test_bm25_selects_relevant_chunk_in_document_order"
+   ],
+   "by_file": {
+    "test_ai_golden": 1,
+    "test_integration_pipeline": 1,
+    "test_unit_components": 1
+   }
+  },
+  "M12_retry_nonretryable": {
+   "description": "Повтор при неисправимой ошибке (нет CLI, нет входа)",
+   "file": "docsum/llm_client.py",
+   "killed": true,
+   "n_killing_tests": 1,
+   "killing_tests": [
+    "test_unit_components::test_missing_cli_is_not_retried"
+   ],
+   "by_file": {
+    "test_unit_components": 1
+   }
+  },
+  "M13_export_without_review": {
+   "description": "Экспорт без подтверждения проверяющего",
+   "file": "docsum/api.py",
+   "killed": true,
+   "n_killing_tests": 1,
+   "killing_tests": [
+    "test_api::test_review_flow_and_export_gate"
+   ],
+   "by_file": {
+    "test_api": 1
+   }
+  },
+  "M14_date_not_checked": {
+   "description": "Даты в резюме не сверяются с текстом",
+   "file": "docsum/validator.py",
+   "killed": true,
+   "n_killing_tests": 1,
+   "killing_tests": [
+    "test_unit_validator::test_invented_date_in_summary_rejected"
+   ],
+   "by_file": {
+    "test_unit_validator": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "experiment": "mapreduce",
+ "date": "2026-12-08 11:25",
+ "machine": {
+  "cpu": "Apple M4 Pro",
+  "os": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.12"
+ },
+ "rows": [
+  {
+   "model": "claude-haiku",
+   "mode": "single",
+   "status": "ok",
+   "total_s": 26.6847,
+   "llm_calls": 1,
+   "input_tokens": 22212,
+   "output_tokens": 7076,
+   "cost_usd": 0.005759,
+   "attempts": 1,
+   "summary_sentences": 9,
+   "key_facts_in_summary": [
+    "186400000",
+    "240календарныхдней",
+    "24месяца",
+    "5%",
+    "0,05%"
+   ],
+   "warnings": [],
+   "cost_api_usd": 0.005247
+  },
+  {
+   "model": "claude-haiku",
+   "mode": "map_reduce",
+   "status": "ok",
+   "total_s": 47.964,
+   "llm_calls": 5,
+   "input_tokens": 47630,
+   "output_tokens": 21050,
+   "cost_usd": 0.01529,
+   "attempts": 5,
+   "summary_sentences": 10,
+   "key_facts_in_summary": [
+    "186400000",
+    "240календарныхдней",
+    "24месяца",
+    "5%",
+    "0,05%"
+   ],
+   "warnings": [],
+   "cost_api_usd": 0.012725
+  },
+  {
+   "model": "claude-opus",
+   "mode": "single",
+   "status": "ok",
+   "total_s": 18.4663,
+   "llm_calls": 1,
+   "input_tokens": 22190,
+   "output_tokens": 2308,
+   "cost_usd": 0.13492,
+   "attempts": 1,
+   "summary_sentences": 9,
+   "key_facts_in_summary": [
+    "186400000",
+    "240календарныхдней",
+    "24месяца",
+    "5%",
+    "0,05%"
+   ],
+   "warnings": [],
+   "cost_api_usd": 0.114512
+  },
+  {
+   "model": "claude-opus",
+   "mode": "map_reduce",
+   "status": "ok",
+   "total_s": 27.1983,
+   "llm_calls": 4,
+   "input_tokens": 40486,
+   "output_tokens": 6669,
+   "cost_usd": 0.295324,
+   "attempts": 4,
+   "summary_sentences": 9,
+   "key_facts_in_summary": [
+    "186400000",
+    "240календарныхдней",
+    "24месяца",
+    "5%"
+   ],
+   "warnings": [],
+   "cost_api_usd": 0.213692
+  }
+ ]
+}

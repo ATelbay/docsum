@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025.",
+    "pages": [
+      1
+    ],
+    "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025.",
+      "pages": [
+        1
+      ],
+      "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0014,
+    "prepare": 0.0005,
+    "llm": 0.0001,
+    "validate_and_merge": 0.0001,
+    "total": 0.0023
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 440,
+    "output_tokens": 69,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "8221ed854e70b4750e30a5f9f34745b335a93eebf483eb819c0ab4324bcde0c2",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 722,
+    "pages_without_text": []
+  },
+  "request_id": "aca7396b0a6c"
+}

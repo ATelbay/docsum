@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "За I квартал 2025 года выполнено 46 заявок из 50 поступивших.",
+    "pages": [
+      1
+    ],
+    "quote": "Всего поступило 50 заявок, выполнено 46 заявок."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "За I квартал 2025 года выполнено 46 заявок из 50 поступивших.",
+      "pages": [
+        1
+      ],
+      "quote": "Всего поступило 50 заявок, выполнено 46 заявок.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.0",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "aee5fc713f73",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0053,
+    "prepare": 0.0014,
+    "llm": 3.7095,
+    "validate_and_merge": 0.0004,
+    "total": 3.7169
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6085,
+    "output_tokens": 173,
+    "api_retries": 0,
+    "cost_usd": 0.000695,
+    "cost_api_usd": 0.000182
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "287b9f063155e49b5623f06652ef891dcbd0a8b93ea9c37dbd87cf949ecb5db2",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 1206,
+    "pages_without_text": []
+  },
+  "request_id": "094c6856b744"
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору.",
+    "pages": [
+      2
+    ],
+    "quote": "4.2. Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору.",
+      "pages": [
+        2
+      ],
+      "quote": "4.2. Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0198,
+    "prepare": 0.0008,
+    "llm": 3.2509,
+    "validate_and_merge": 0.0004,
+    "total": 3.2721
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6121,
+    "output_tokens": 92,
+    "api_retries": 0,
+    "cost_usd": 0.000658,
+    "cost_api_usd": 0.000145
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "7455e5a3b29e232d45c8867ce1f8c382b13a4a1869e9edb1d6dc0448cc1c9c64",
+    "n_pages": 2,
+    "n_chunks": 2,
+    "n_chars": 1153,
+    "pages_without_text": []
+  },
+  "request_id": "eb775a07b090"
+}

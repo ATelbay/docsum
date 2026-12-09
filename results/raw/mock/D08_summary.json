@@ -1,0 +1,359 @@
+{
+  "status": "ok",
+  "result": {
+    "doc_type": "contract",
+    "summary": [
+      {
+        "text": "12 Dostyk Avenue, Almaty April 22, 2025 Northwind Analytics LLP Attn: Aidar Nurlanov, Managing Partner Dear Mr.",
+        "pages": [
+          1
+        ],
+        "quote": "12 Dostyk Avenue, Almaty April 22, 2025 Northwind Analytics LLP Attn: Aidar Nurlanov, Managing Partner Dear Mr."
+      },
+      {
+        "text": "Nurlanov, Re: Service Agreement No.",
+        "pages": [
+          1
+        ],
+        "quote": "Nurlanov, Re: Service Agreement No."
+      },
+      {
+        "text": "NA-2025-07 — request to extend the reporting deadline We confirm that invoice No.",
+        "pages": [
+          1
+        ],
+        "quote": "NA-2025-07 — request to extend the reporting deadline We confirm that invoice No."
+      },
+      {
+        "text": "2025-044 for USD 18,500 was paid on April 2, 2025.",
+        "pages": [
+          1
+        ],
+        "quote": "2025-044 for USD 18,500 was paid on April 2, 2025."
+      },
+      {
+        "text": "Due to the migration of our warehouse management system, the sales data for April will be available later than planned.",
+        "pages": [
+          1
+        ],
+        "quote": "Due to the migration of our warehouse management system, the sales data for April will be available later than planned."
+      },
+      {
+        "text": "All other terms of the Agreement remain unchanged.",
+        "pages": [
+          1
+        ],
+        "quote": "All other terms of the Agreement remain unchanged."
+      },
+      {
+        "text": "Please confirm your agreement in writing by April 25, 2025.",
+        "pages": [
+          1
+        ],
+        "quote": "Please confirm your agreement in writing by April 25, 2025."
+      }
+    ],
+    "fields": {
+      "parties": [
+        {
+          "value": "Blue River Trading Ltd.",
+          "pages": [
+            1
+          ],
+          "quote": "Sincerely, Sarah Collins Director, Blue River Trading Ltd."
+        },
+        {
+          "value": "Northwind Analytics LLP",
+          "pages": [
+            1
+          ],
+          "quote": "12 Dostyk Avenue, Almaty April 22, 2025 Northwind Analytics LLP Attn: Aidar Nurlanov, Managing Partner Dear Mr."
+        }
+      ],
+      "dates": [
+        {
+          "value": "April 22, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "12 Dostyk Avenue, Almaty April 22, 2025 Northwind Analytics LLP Attn: Aidar Nurlanov, Managing Partner Dear Mr."
+        },
+        {
+          "value": "April 2, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "2025-044 for USD 18,500 was paid on April 2, 2025."
+        },
+        {
+          "value": "April 30, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025."
+        },
+        {
+          "value": "May 15, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025."
+        },
+        {
+          "value": "April 25, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "Please confirm your agreement in writing by April 25, 2025."
+        }
+      ],
+      "amounts": [
+        {
+          "value": "USD 18,500",
+          "pages": [
+            1
+          ],
+          "quote": "2025-044 for USD 18,500 was paid on April 2, 2025."
+        }
+      ],
+      "terms": [
+        {
+          "value": "не найдено",
+          "pages": []
+        }
+      ],
+      "obligations": [
+        {
+          "value": "не найдено",
+          "pages": []
+        }
+      ]
+    },
+    "uncertain": []
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "summary[0]",
+      "text": "12 Dostyk Avenue, Almaty April 22, 2025 Northwind Analytics LLP Attn: Aidar Nurlanov, Managing Partner Dear Mr.",
+      "pages": [
+        1
+      ],
+      "quote": "12 Dostyk Avenue, Almaty April 22, 2025 Northwind Analytics LLP Attn: Aidar Nurlanov, Managing Partner Dear Mr.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "summary[1]",
+      "text": "Nurlanov, Re: Service Agreement No.",
+      "pages": [
+        1
+      ],
+      "quote": "Nurlanov, Re: Service Agreement No.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "summary[2]",
+      "text": "NA-2025-07 — request to extend the reporting deadline We confirm that invoice No.",
+      "pages": [
+        1
+      ],
+      "quote": "NA-2025-07 — request to extend the reporting deadline We confirm that invoice No.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "summary[3]",
+      "text": "2025-044 for USD 18,500 was paid on April 2, 2025.",
+      "pages": [
+        1
+      ],
+      "quote": "2025-044 for USD 18,500 was paid on April 2, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "summary[4]",
+      "text": "Due to the migration of our warehouse management system, the sales data for April will be available later than planned.",
+      "pages": [
+        1
+      ],
+      "quote": "Due to the migration of our warehouse management system, the sales data for April will be available later than planned.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "summary[5]",
+      "text": "All other terms of the Agreement remain unchanged.",
+      "pages": [
+        1
+      ],
+      "quote": "All other terms of the Agreement remain unchanged.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "summary[6]",
+      "text": "Please confirm your agreement in writing by April 25, 2025.",
+      "pages": [
+        1
+      ],
+      "quote": "Please confirm your agreement in writing by April 25, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.parties[0]",
+      "text": "Blue River Trading Ltd.",
+      "pages": [
+        1
+      ],
+      "quote": "Sincerely, Sarah Collins Director, Blue River Trading Ltd.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": null,
+      "low_support": false
+    },
+    {
+      "item": "fields.parties[1]",
+      "text": "Northwind Analytics LLP",
+      "pages": [
+        1
+      ],
+      "quote": "12 Dostyk Avenue, Almaty April 22, 2025 Northwind Analytics LLP Attn: Aidar Nurlanov, Managing Partner Dear Mr.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": null,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[0]",
+      "text": "April 22, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "12 Dostyk Avenue, Almaty April 22, 2025 Northwind Analytics LLP Attn: Aidar Nurlanov, Managing Partner Dear Mr.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": null,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[1]",
+      "text": "April 2, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "2025-044 for USD 18,500 was paid on April 2, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": null,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[2]",
+      "text": "April 30, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": null,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[3]",
+      "text": "May 15, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": null,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[4]",
+      "text": "April 25, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "Please confirm your agreement in writing by April 25, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": null,
+      "low_support": false
+    },
+    {
+      "item": "fields.amounts[0]",
+      "text": "USD 18,500",
+      "pages": [
+        1
+      ],
+      "quote": "2025-044 for USD 18,500 was paid on April 2, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": null,
+      "low_support": false
+    }
+  ],
+  "review_required": true,
+  "review_reasons": [
+    "документ с юридической силой: подтверждение обязательно"
+  ],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0001,
+    "prepare": 0.0004,
+    "llm": 0.0004,
+    "validate_and_merge": 0.0003,
+    "total": 0.0016
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 605,
+    "output_tokens": 659,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "single",
+  "doc": {
+    "sha": "8221ed854e70b4750e30a5f9f34745b335a93eebf483eb819c0ab4324bcde0c2",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 722,
+    "pages_without_text": []
+  },
+  "request_id": "4e3f9649301b"
+}

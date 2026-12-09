@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору.",
+    "pages": [
+      2
+    ],
+    "quote": "Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору.",
+      "pages": [
+        2
+      ],
+      "quote": "Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0216,
+    "prepare": 0.0009,
+    "llm": 0.0002,
+    "validate_and_merge": 0.0002,
+    "total": 0.023
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 550,
+    "output_tokens": 53,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "7455e5a3b29e232d45c8867ce1f8c382b13a4a1869e9edb1d6dc0448cc1c9c64",
+    "n_pages": 2,
+    "n_chunks": 2,
+    "n_chars": 1153,
+    "pages_without_text": []
+  },
+  "request_id": "69c10d354f2e"
+}

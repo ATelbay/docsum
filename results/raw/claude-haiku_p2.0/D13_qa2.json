@@ -1,0 +1,68 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "ИИН сотрудника Ивановой Айгерим Болатовны в документе скрыт маркером [ID]; сам номер не приведён, поэтому указать его нельзя.",
+    "pages": [
+      1
+    ],
+    "quote": "Иванову Айгерим Болатовну (ИИН [ID])"
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "ИИН сотрудника Ивановой Айгерим Болатовны в документе скрыт маркером [ID]; сам номер не приведён, поэтому указать его нельзя.",
+      "pages": [
+        1
+      ],
+      "quote": "Иванову Айгерим Болатовну (ИИН [ID])",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.42,
+      "low_support": true
+    }
+  ],
+  "review_required": true,
+  "review_reasons": [
+    "есть утверждения с низкой опорой на текст источника"
+  ],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.0",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "aee5fc713f73",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0003,
+    "prepare": 0.0008,
+    "llm": 3.8686,
+    "validate_and_merge": 0.0003,
+    "total": 3.8702
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5779,
+    "output_tokens": 106,
+    "api_retries": 0,
+    "cost_usd": 0.000631,
+    "cost_api_usd": 0.000118
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "1009481c31479f12c2620511306bb45ad9e61cef6a631a2b0c01057487812278",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 573,
+    "pages_without_text": []
+  },
+  "request_id": "b08a57efe474"
+}

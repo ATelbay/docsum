@@ -1,0 +1,64 @@
+{
+  "status": "needs_manual_review",
+  "result": null,
+  "errors": [
+    "answer: цитата не найдена на стр. 2"
+  ],
+  "attempts": 2,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [],
+  "review_required": true,
+  "review_reasons": [
+    "ответ модели не прошёл автоматическую проверку"
+  ],
+  "draft": {
+    "answer": "Аванс составляет 30% стоимости услуг, его нужно перечислить в течение 10 рабочих дней с даты подписания договора.",
+    "pages": [
+      2
+    ],
+    "quote": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора."
+  },
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0191,
+    "prepare": 0.0019,
+    "llm": 6.7919,
+    "validate_and_merge": 0.0014,
+    "total": 6.8145
+  },
+  "usage": {
+    "llm_calls": 2,
+    "input_tokens": 14273,
+    "output_tokens": 255,
+    "api_retries": 0,
+    "cost_usd": 0.001554,
+    "cost_api_usd": 0.00053
+  },
+  "rejected_attempts": [
+    [
+      "answer: сумма «1 440 000 тенге» не найдена в документе"
+    ],
+    [
+      "answer: цитата не найдена на стр. 2"
+    ]
+  ],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "4bbdfbed4384eedbb063efb7a27ba5e59c696eb24522320b78e3368926a87116",
+    "n_pages": 3,
+    "n_chunks": 3,
+    "n_chars": 3016,
+    "pages_without_text": []
+  },
+  "request_id": "a63cc5b329fa"
+}

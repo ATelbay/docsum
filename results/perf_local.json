@@ -1,0 +1,163 @@
+{
+ "experiment": "local",
+ "date": "2026-12-08 11:14",
+ "machine": {
+  "cpu": "Apple M4 Pro",
+  "os": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.12"
+ },
+ "reps": 30,
+ "stages": {
+  "D04 (TXT, 1 стр.)": {
+   "extract": {
+    "median_ms": 0.1,
+    "p95_ms": 0.2
+   },
+   "prepare": {
+    "median_ms": 0.6,
+    "p95_ms": 0.7
+   },
+   "llm": {
+    "median_ms": 0.4,
+    "p95_ms": 0.5
+   },
+   "validate_and_merge": {
+    "median_ms": 0.5,
+    "p95_ms": 0.6
+   },
+   "total": {
+    "median_ms": 2.0,
+    "p95_ms": 2.25
+   }
+  },
+  "D05 (DOCX)": {
+   "extract": {
+    "median_ms": 3.3,
+    "p95_ms": 6.16
+   },
+   "prepare": {
+    "median_ms": 0.8,
+    "p95_ms": 1.0
+   },
+   "llm": {
+    "median_ms": 0.6,
+    "p95_ms": 0.7
+   },
+   "validate_and_merge": {
+    "median_ms": 0.6,
+    "p95_ms": 0.65
+   },
+   "total": {
+    "median_ms": 5.8,
+    "p95_ms": 9.25
+   }
+  },
+  "D01 (PDF, 3 стр.)": {
+   "extract": {
+    "median_ms": 24.95,
+    "p95_ms": 26.4
+   },
+   "prepare": {
+    "median_ms": 2.0,
+    "p95_ms": 2.1
+   },
+   "llm": {
+    "median_ms": 1.3,
+    "p95_ms": 1.45
+   },
+   "validate_and_merge": {
+    "median_ms": 1.0,
+    "p95_ms": 1.1
+   },
+   "total": {
+    "median_ms": 30.05,
+    "p95_ms": 33.14
+   }
+  },
+  "D11 (PDF, 24 стр.)": {
+   "extract": {
+    "median_ms": 29.65,
+    "p95_ms": 33.3
+   },
+   "prepare": {
+    "median_ms": 25.3,
+    "p95_ms": 25.91
+   },
+   "llm": {
+    "median_ms": 17.0,
+    "p95_ms": 24.68
+   },
+   "validate_and_merge": {
+    "median_ms": 7.0,
+    "p95_ms": 7.35
+   },
+   "total": {
+    "median_ms": 79.5,
+    "p95_ms": 83.71
+   }
+  }
+ },
+ "profile_D11_top": [
+  {
+   "func": "pipeline.py:run",
+   "cum_ms_per_run": 83.7,
+   "calls_per_run": 1
+  },
+  {
+   "func": "extractor.py:load",
+   "cum_ms_per_run": 29.4,
+   "calls_per_run": 1
+  },
+  {
+   "func": "extractor.py:_read_pdf",
+   "cum_ms_per_run": 28.64,
+   "calls_per_run": 1
+  },
+  {
+   "func": "subprocess.py:run",
+   "cum_ms_per_run": 27.37,
+   "calls_per_run": 2
+  },
+  {
+   "func": "pipeline.py:_map_reduce",
+   "cum_ms_per_run": 26.83,
+   "calls_per_run": 1
+  },
+  {
+   "func": "subprocess.py:communicate",
+   "cum_ms_per_run": 23.65,
+   "calls_per_run": 2
+  },
+  {
+   "func": "subprocess.py:_communicate",
+   "cum_ms_per_run": 23.61,
+   "calls_per_run": 2
+  },
+  {
+   "func": "validator.py:__init__",
+   "cum_ms_per_run": 23.58,
+   "calls_per_run": 1
+  },
+  {
+   "func": "pipeline.py:<lambda>",
+   "cum_ms_per_run": 18.47,
+   "calls_per_run": 3
+  },
+  {
+   "func": "pipeline.py:_ask",
+   "cum_ms_per_run": 17.13,
+   "calls_per_run": 3
+  },
+  {
+   "func": "llm_client.py:call_with_retry_meta",
+   "cum_ms_per_run": 14.74,
+   "calls_per_run": 4
+  },
+  {
+   "func": "llm_client.py:_complete_meta",
+   "cum_ms_per_run": 14.29,
+   "calls_per_run": 4
+  }
+ ],
+ "note": "MockLLM вместо модели: измеряется только собственный код конвейера"
+}

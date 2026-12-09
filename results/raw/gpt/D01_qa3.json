@@ -1,0 +1,51 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "не найдено",
+    "pages": [],
+    "quote": ""
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "codex-cli:gpt-6.2-astra"
+  },
+  "timings": {
+    "extract": 0.0426,
+    "prepare": 0.0026,
+    "llm": 6.6196,
+    "validate_and_merge": 0.0003,
+    "total": 6.6654
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 21427,
+    "output_tokens": 18,
+    "api_retries": 0,
+    "cost_usd": 0.172136,
+    "cost_api_usd": 0.010712
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "4bbdfbed4384eedbb063efb7a27ba5e59c696eb24522320b78e3368926a87116",
+    "n_pages": 3,
+    "n_chunks": 3,
+    "n_chars": 3016,
+    "pages_without_text": []
+  },
+  "request_id": "0695e71364cf"
+}

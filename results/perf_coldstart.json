@@ -1,0 +1,37 @@
+{
+ "experiment": "coldstart",
+ "date": "2026-12-08 11:14",
+ "machine": {
+  "cpu": "Apple M4 Pro",
+  "os": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.12"
+ },
+ "rows": [
+  {
+   "import_and_create_app_s": 0.172,
+   "first_request_s": 0.022,
+   "second_request_s": 0.003
+  },
+  {
+   "import_and_create_app_s": 0.124,
+   "first_request_s": 0.016,
+   "second_request_s": 0.003
+  },
+  {
+   "import_and_create_app_s": 0.119,
+   "first_request_s": 0.016,
+   "second_request_s": 0.003
+  },
+  {
+   "import_and_create_app_s": 0.12,
+   "first_request_s": 0.015,
+   "second_request_s": 0.003
+  },
+  {
+   "import_and_create_app_s": 0.12,
+   "first_request_s": 0.015,
+   "second_request_s": 0.003
+  }
+ ],
+ "median_import_s": 0.12
+}

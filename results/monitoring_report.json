@@ -1,0 +1,170 @@
+{
+ "thresholds": {
+  "p95_latency_s": 60,
+  "error_rate": 0.05,
+  "manual_review_rate": 0.25,
+  "injection_warning_rate": 0.1,
+  "first_attempt_reject_rate": 0.2
+ },
+ "by_source": {
+  "claude-haiku": {
+   "requests": 40,
+   "status": {
+    "needs_manual_review": 1,
+    "ok": 38,
+    "rejected_input": 1
+   },
+   "error_rate": 0.0,
+   "rejected_input_rate": 0.025,
+   "manual_review_rate": 0.3,
+   "needs_manual_review_rate": 0.025,
+   "first_attempt_reject_rate": 0.103,
+   "injection_warning_rate": 0.05,
+   "cache_hit_rate": 0.0,
+   "latency_p50_s": 3.707,
+   "latency_p95_s": 18.587,
+   "latency_max_s": 46.6712,
+   "tokens_total": 371275,
+   "cost_usd_known": 0.0615,
+   "error_kinds": {
+    "amount": 1,
+    "quote": 2,
+    "page": 2
+   },
+   "models": {
+    "claude-cli:claude-haiku-5-5": 40
+   },
+   "prompt_versions": {
+    "p2.1": 40
+   },
+   "low_support_items": 16,
+   "review_decisions": {},
+   "alerts": [
+    {
+     "metric": "manual_review_rate",
+     "value": 0.3,
+     "threshold": 0.25
+    }
+   ]
+  },
+  "claude-opus": {
+   "requests": 40,
+   "status": {
+    "ok": 39,
+    "rejected_input": 1
+   },
+   "error_rate": 0.0,
+   "rejected_input_rate": 0.025,
+   "manual_review_rate": 0.175,
+   "needs_manual_review_rate": 0.0,
+   "first_attempt_reject_rate": 0.026,
+   "injection_warning_rate": 0.05,
+   "cache_hit_rate": 0.0,
+   "latency_p50_s": 3.925,
+   "latency_p95_s": 20.216,
+   "latency_max_s": 34.2482,
+   "tokens_total": 318303,
+   "cost_usd_known": 1.7501,
+   "error_kinds": {
+    "quote": 1
+   },
+   "models": {
+    "claude-cli:claude-opus-5-5": 40
+   },
+   "prompt_versions": {
+    "p2.1": 40
+   },
+   "low_support_items": 0,
+   "review_decisions": {},
+   "alerts": []
+  },
+  "gpt": {
+   "requests": 40,
+   "status": {
+    "ok": 39,
+    "rejected_input": 1
+   },
+   "error_rate": 0.0,
+   "rejected_input_rate": 0.025,
+   "manual_review_rate": 0.175,
+   "needs_manual_review_rate": 0.0,
+   "first_attempt_reject_rate": 0.0,
+   "injection_warning_rate": 0.05,
+   "cache_hit_rate": 0.0,
+   "latency_p50_s": 8.474,
+   "latency_p95_s": 56.047,
+   "latency_max_s": 86.4203,
+   "tokens_total": 917158,
+   "cost_usd_known": 8.1615,
+   "error_kinds": {},
+   "models": {
+    "codex-cli:gpt-6.2-astra": 40
+   },
+   "prompt_versions": {
+    "p2.1": 40
+   },
+   "low_support_items": 0,
+   "review_decisions": {},
+   "alerts": []
+  },
+  "api_log": {
+   "requests": 5,
+   "status": {
+    "ok": 5
+   },
+   "error_rate": 0.0,
+   "rejected_input_rate": 0.0,
+   "manual_review_rate": 0.6,
+   "needs_manual_review_rate": 0.0,
+   "first_attempt_reject_rate": 0.25,
+   "injection_warning_rate": 0.2,
+   "cache_hit_rate": 0.2,
+   "latency_p50_s": 10.796,
+   "latency_p95_s": 20.036,
+   "latency_max_s": 21.1751,
+   "tokens_total": 44200,
+   "cost_usd_known": 0.0081,
+   "error_kinds": {},
+   "models": {
+    "claude-cli:claude-haiku-5-5": 5
+   },
+   "prompt_versions": {
+    "p2.1": 5
+   },
+   "low_support_items": 0,
+   "review_decisions": {
+    "approve": 1
+   },
+   "alerts": [
+    {
+     "metric": "manual_review_rate",
+     "value": 0.6,
+     "threshold": 0.25
+    },
+    {
+     "metric": "injection_warning_rate",
+     "value": 0.2,
+     "threshold": 0.1
+    },
+    {
+     "metric": "first_attempt_reject_rate",
+     "value": 0.25,
+     "threshold": 0.2
+    }
+   ]
+  }
+ },
+ "drift_vs_golden": {
+  "psi_pages": 1.6681,
+  "ext_share_ref": {
+   ".pdf": 0.46,
+   ".docx": 0.23,
+   ".txt": 0.31
+  },
+  "ext_share_cur": {
+   ".docx": 0.33,
+   ".pdf": 0.67
+  },
+  "rejected_share_cur": 0.0
+ }
+}

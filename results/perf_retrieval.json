@@ -1,0 +1,107 @@
+{
+ "experiment": "retrieval",
+ "date": "2026-12-08 11:23",
+ "machine": {
+  "cpu": "Apple M4 Pro",
+  "os": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.12"
+ },
+ "rows": [
+  {
+   "model": "claude-haiku",
+   "mode": "qa_full",
+   "q": "Какой гарантийный срок на результат работ?",
+   "status": "ok",
+   "answer": "Гарантийный срок на результат работ составляет 24 месяца с даты подписания акта приёмки объекта в эксплуатацию.",
+   "correct": true,
+   "pages": [
+    13
+   ],
+   "total_s": 4.5045,
+   "input_tokens": 21914,
+   "output_tokens": 316,
+   "cost_usd": 0.002349,
+   "cost_api_usd": 0.001837
+  },
+  {
+   "model": "claude-haiku",
+   "mode": "qa_full",
+   "q": "Какова цена договора?",
+   "status": "ok",
+   "answer": "186 400 000 (сто восемьдесят шесть миллионов четыреста тысяч) тенге, включая НДС.",
+   "correct": true,
+   "pages": [
+    4
+   ],
+   "total_s": 3.605,
+   "input_tokens": 21915,
+   "output_tokens": 123,
+   "cost_usd": 0.002253,
+   "cost_api_usd": 0.00174
+  },
+  {
+   "model": "claude-haiku",
+   "mode": "qa_full",
+   "q": "Какой процент гарантийного удержания?",
+   "status": "ok",
+   "answer": "5% от стоимости каждого акта выполненных работ в качестве гарантийного удержания.",
+   "correct": true,
+   "pages": [
+    21
+   ],
+   "total_s": 3.5733,
+   "input_tokens": 21919,
+   "output_tokens": 93,
+   "cost_usd": 0.002238,
+   "cost_api_usd": 0.001726
+  },
+  {
+   "model": "claude-haiku",
+   "mode": "qa_retrieval",
+   "q": "Какой гарантийный срок на результат работ?",
+   "status": "ok",
+   "answer": "24 месяца с даты подписания акта приёмки объекта в эксплуатацию.",
+   "correct": true,
+   "pages": [
+    13
+   ],
+   "total_s": 3.8421,
+   "input_tokens": 7214,
+   "output_tokens": 96,
+   "cost_usd": 0.000769,
+   "cost_api_usd": 0.000257
+  },
+  {
+   "model": "claude-haiku",
+   "mode": "qa_retrieval",
+   "q": "Какова цена договора?",
+   "status": "ok",
+   "answer": "186 400 000 (сто восемьдесят шесть миллионов четыреста тысяч) тенге, включая НДС.",
+   "correct": true,
+   "pages": [
+    4
+   ],
+   "total_s": 3.4441,
+   "input_tokens": 6532,
+   "output_tokens": 123,
+   "cost_usd": 0.000715,
+   "cost_api_usd": 0.000202
+  },
+  {
+   "model": "claude-haiku",
+   "mode": "qa_retrieval",
+   "q": "Какой процент гарантийного удержания?",
+   "status": "ok",
+   "answer": "5% от стоимости каждого акта выполненных работ",
+   "correct": true,
+   "pages": [
+    21
+   ],
+   "total_s": 3.3676,
+   "input_tokens": 6518,
+   "output_tokens": 81,
+   "cost_usd": 0.000692,
+   "cost_api_usd": 0.00018
+  }
+ ]
+}

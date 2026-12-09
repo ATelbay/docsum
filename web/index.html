@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DocSum</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo">DS</span>
+    <div>
+      <div class="title">DocSum</div>
+      <div class="subtitle">Анализ и суммаризация документов · проверка источников · решение человека</div>
+    </div>
+  </div>
+  <div class="who">
+    <label for="userSel">Пользователь</label>
+    <select id="userSel">
+      <option value="demo-alice">alice — менеджер</option>
+      <option value="demo-bob">bob — менеджер</option>
+      <option value="demo-lawyer">lawyer — проверяющий</option>
+    </select>
+    <span id="versions" class="muted small"></span>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="work">Документы</button>
+  <button class="tab" data-tab="queue" id="tabQueue">Очередь проверки <span id="queueCount" class="count"></span></button>
+  <button class="tab" data-tab="metrics" id="tabMetrics">Мониторинг</button>
+</nav>
+
+<main>
+  <section id="work" class="panel active">
+    <div class="grid">
+      <aside class="col-left">
+        <form id="uploadForm" class="card">
+          <h2>Новый запрос</h2>
+          <label class="file">
+            <input type="file" id="file" accept=".pdf,.docx,.txt" required>
+            <span id="fileName">Выберите PDF, DOCX или TXT (до 10 МБ)</span>
+          </label>
+          <div class="seg">
+            <label><input type="radio" name="task" value="summary" checked> Резюме и поля</label>
+            <label><input type="radio" name="task" value="qa"> Вопрос по документу</label>
+          </div>
+          <input type="text" id="question" placeholder="Например: Какой срок оплаты?" maxlength="500" hidden>
+          <label for="model" class="small muted">Модель</label>
+          <select id="model">
+            <option value="mock">mock — заглушка без ИИ (мгновенно)</option>
+            <option value="claude-haiku">Claude Haiku 5.5 (подписка)</option>
+            <option value="claude-opus">Claude Opus 5.5 (подписка)</option>
+            <option value="gpt">GPT-6.2 Astra (подписка ChatGPT)</option>
+          </select>
+          <button type="submit" class="primary">Отправить</button>
+          <div id="formMsg" class="msg"></div>
+        </form>
+        <div class="card">
+          <h2>Задания</h2>
+          <ul id="jobList" class="joblist"></ul>
+        </div>
+      </aside>
+
+      <div class="col-right">
+        <div id="empty" class="card empty">Выберите задание слева или отправьте новый документ.</div>
+        <div id="detail" hidden>
+          <div class="card">
+            <div class="row between">
+              <div>
+                <h2 id="dTitle"></h2>
+                <div id="dMeta" class="muted small"></div>
+              </div>
+              <span id="dStatus" class="badge"></span>
+            </div>
+            <div id="dReview" class="banner" hidden></div>
+            <ul id="dWarnings" class="warnings"></ul>
+            <div id="dErrors" class="errors" hidden></div>
+            <div id="dStats" class="stats"></div>
+          </div>
+
+          <div class="card" id="answerCard" hidden>
+            <h3>Ответ</h3>
+            <p id="answer" class="answer"></p>
+          </div>
+
+          <div class="card" id="summaryCard" hidden>
+            <h3>Резюме <span class="muted small">— нажмите на предложение, чтобы увидеть цитату в источнике</span></h3>
+            <ol id="summary" class="summary"></ol>
+            <h3>Ключевые поля</h3>
+            <table class="fields">
+              <thead><tr><th>Поле</th><th>Значение</th><th>Стр.</th><th>Проверка</th></tr></thead>
+              <tbody id="fields"></tbody>
+            </table>
+            <div id="uncertainBox" hidden>
+              <h3>Не удалось установить по тексту <span class="muted small">— отметки модели, проверьте при необходимости</span></h3>
+              <ul id="uncertain" class="uncertain"></ul>
+            </div>
+          </div>
+
+          <div class="card" id="sourceCard" hidden>
+            <div class="row between">
+              <h3>Источник <span class="muted small">(текст, который видела модель; ПДн замаскированы)</span></h3>
+              <select id="pageSel"></select>
+            </div>
+            <div id="evidence" class="evidence muted small"></div>
+            <pre id="pageText" class="page"></pre>
+          </div>
+
+          <div class="card" id="reviewCard" hidden>
+            <h3>Решение проверяющего</h3>
+            <div class="row gap">
+              <button id="btnApprove" class="ok">Принять</button>
+              <button id="btnEdit">Исправить…</button>
+              <button id="btnReject" class="danger">Отклонить</button>
+            </div>
+            <textarea id="editBox" rows="12" hidden spellcheck="false"></textarea>
+            <input type="text" id="comment" placeholder="Комментарий (обязателен при отклонении)">
+            <div id="reviewMsg" class="msg"></div>
+          </div>
+
+          <div class="card">
+            <h3>История и экспорт</h3>
+            <ul id="history" class="history"></ul>
+            <div class="row gap">
+              <button id="btnJson">Скачать JSON</button>
+              <button id="btnDocx">Скачать DOCX</button>
+            </div>
+            <div id="exportMsg" class="msg"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="queue" class="panel">
+    <div class="card">
+      <h2>Очередь проверки</h2>
+      <p class="muted small">Задания, где проверка человеком обязательна: ответ не прошёл валидатор, договор,
+        инструкции в тексте, низкая опора утверждений на источник, страницы без текста.</p>
+      <ul id="queueList" class="joblist"></ul>
+    </div>
+  </section>
+
+  <section id="metrics" class="panel">
+    <div class="card">
+      <h2>Мониторинг (по журналу запросов)</h2>
+      <div id="metricTiles" class="tiles"></div>
+      <h3>Оповещения</h3>
+      <ul id="alerts" class="warnings"></ul>
+      <h3>Подробно</h3>
+      <pre id="metricsRaw" class="page small"></pre>
+    </div>
+  </section>
+</main>
+</body>
+</html>

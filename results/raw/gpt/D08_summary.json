@@ -1,0 +1,430 @@
+{
+  "status": "ok",
+  "result": {
+    "doc_type": "letter",
+    "summary": [
+      {
+        "text": "Blue River Trading Ltd. requests a reporting deadline extension under Service Agreement No. NA-2025-07.",
+        "pages": [
+          1
+        ],
+        "quote": "Re: Service Agreement No. NA-2025-07 — request to extend the reporting deadline"
+      },
+      {
+        "text": "Blue River Trading Ltd. confirms that invoice No. 2025-044 for USD 18,500 was paid on April 2, 2025.",
+        "pages": [
+          1
+        ],
+        "quote": "We confirm that invoice No. 2025-044 for USD 18,500 was paid on April 2, 2025."
+      },
+      {
+        "text": "The warehouse management system migration will delay the availability of April sales data.",
+        "pages": [
+          1
+        ],
+        "quote": "Due to the migration of our warehouse management system, the sales data for April will be available later than planned."
+      },
+      {
+        "text": "The requested extension would move the April analytics report deadline from April 30, 2025 to May 15, 2025.",
+        "pages": [
+          1
+        ],
+        "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025."
+      },
+      {
+        "text": "All other terms of the Agreement remain unchanged.",
+        "pages": [
+          1
+        ],
+        "quote": "All other terms of the Agreement remain unchanged."
+      },
+      {
+        "text": "Blue River Trading Ltd. asks Northwind Analytics LLP to confirm its agreement in writing by April 25, 2025.",
+        "pages": [
+          1
+        ],
+        "quote": "Please confirm your agreement in writing by April 25, 2025."
+      }
+    ],
+    "fields": {
+      "parties": [
+        {
+          "value": "Blue River Trading Ltd.",
+          "pages": [
+            1
+          ],
+          "quote": "Director, Blue River Trading Ltd."
+        },
+        {
+          "value": "Northwind Analytics LLP",
+          "pages": [
+            1
+          ],
+          "quote": "Northwind Analytics LLP\nAttn: Aidar Nurlanov, Managing Partner"
+        }
+      ],
+      "dates": [
+        {
+          "value": "April 22, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "April 22, 2025"
+        },
+        {
+          "value": "April 2, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "was paid on April 2, 2025."
+        },
+        {
+          "value": "April 30, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "be extended from April 30, 2025 to May 15, 2025."
+        },
+        {
+          "value": "May 15, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "be extended from April 30, 2025 to May 15, 2025."
+        },
+        {
+          "value": "April 25, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "Please confirm your agreement in writing by April 25, 2025."
+        }
+      ],
+      "amounts": [
+        {
+          "value": "USD 18,500",
+          "pages": [
+            1
+          ],
+          "quote": "invoice No. 2025-044 for USD 18,500"
+        }
+      ],
+      "terms": [
+        {
+          "value": "April",
+          "pages": [
+            1
+          ],
+          "quote": "the April analytics report"
+        },
+        {
+          "value": "from April 30, 2025 to May 15, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025."
+        },
+        {
+          "value": "by April 25, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "Please confirm your agreement in writing by April 25, 2025."
+        }
+      ],
+      "obligations": [
+        {
+          "value": "Invoice No. 2025-044 paid",
+          "pages": [
+            1
+          ],
+          "quote": "We confirm that invoice No. 2025-044 for USD 18,500 was paid on April 2, 2025."
+        },
+        {
+          "value": "Written confirmation requested",
+          "pages": [
+            1
+          ],
+          "quote": "Please confirm your agreement in writing by April 25, 2025."
+        }
+      ]
+    },
+    "uncertain": [
+      "Whether Northwind Analytics LLP agreed to the extension — не найдено. [p.1] “Please confirm your agreement in writing by April 25, 2025.”"
+    ]
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "summary[0]",
+      "text": "Blue River Trading Ltd. requests a reporting deadline extension under Service Agreement No. NA-2025-07.",
+      "pages": [
+        1
+      ],
+      "quote": "Re: Service Agreement No. NA-2025-07 — request to extend the reporting deadline",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.91,
+      "low_support": false
+    },
+    {
+      "item": "summary[1]",
+      "text": "Blue River Trading Ltd. confirms that invoice No. 2025-044 for USD 18,500 was paid on April 2, 2025.",
+      "pages": [
+        1
+      ],
+      "quote": "We confirm that invoice No. 2025-044 for USD 18,500 was paid on April 2, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "summary[2]",
+      "text": "The warehouse management system migration will delay the availability of April sales data.",
+      "pages": [
+        1
+      ],
+      "quote": "Due to the migration of our warehouse management system, the sales data for April will be available later than planned.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.9,
+      "low_support": false
+    },
+    {
+      "item": "summary[3]",
+      "text": "The requested extension would move the April analytics report deadline from April 30, 2025 to May 15, 2025.",
+      "pages": [
+        1
+      ],
+      "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.8,
+      "low_support": false
+    },
+    {
+      "item": "summary[4]",
+      "text": "All other terms of the Agreement remain unchanged.",
+      "pages": [
+        1
+      ],
+      "quote": "All other terms of the Agreement remain unchanged.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "summary[5]",
+      "text": "Blue River Trading Ltd. asks Northwind Analytics LLP to confirm its agreement in writing by April 25, 2025.",
+      "pages": [
+        1
+      ],
+      "quote": "Please confirm your agreement in writing by April 25, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.91,
+      "low_support": false
+    },
+    {
+      "item": "fields.parties[0]",
+      "text": "Blue River Trading Ltd.",
+      "pages": [
+        1
+      ],
+      "quote": "Director, Blue River Trading Ltd.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.parties[1]",
+      "text": "Northwind Analytics LLP",
+      "pages": [
+        1
+      ],
+      "quote": "Northwind Analytics LLP\nAttn: Aidar Nurlanov, Managing Partner",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[0]",
+      "text": "April 22, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "April 22, 2025",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[1]",
+      "text": "April 2, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "was paid on April 2, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[2]",
+      "text": "April 30, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "be extended from April 30, 2025 to May 15, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[3]",
+      "text": "May 15, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "be extended from April 30, 2025 to May 15, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[4]",
+      "text": "April 25, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "Please confirm your agreement in writing by April 25, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.amounts[0]",
+      "text": "USD 18,500",
+      "pages": [
+        1
+      ],
+      "quote": "invoice No. 2025-044 for USD 18,500",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.terms[0]",
+      "text": "April",
+      "pages": [
+        1
+      ],
+      "quote": "the April analytics report",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.terms[1]",
+      "text": "from April 30, 2025 to May 15, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.terms[2]",
+      "text": "by April 25, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "Please confirm your agreement in writing by April 25, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.obligations[0]",
+      "text": "Invoice No. 2025-044 paid",
+      "pages": [
+        1
+      ],
+      "quote": "We confirm that invoice No. 2025-044 for USD 18,500 was paid on April 2, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.obligations[1]",
+      "text": "Written confirmation requested",
+      "pages": [
+        1
+      ],
+      "quote": "Please confirm your agreement in writing by April 25, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.67,
+      "low_support": false
+    }
+  ],
+  "review_required": true,
+  "review_reasons": [
+    "модель отметила неуверенные места"
+  ],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "codex-cli:gpt-6.2-astra"
+  },
+  "timings": {
+    "extract": 0.0004,
+    "prepare": 0.0008,
+    "llm": 25.1708,
+    "validate_and_merge": 0.0006,
+    "total": 25.173
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 20864,
+    "output_tokens": 968,
+    "api_retries": 0,
+    "cost_usd": 0.205632,
+    "cost_api_usd": 0.044208
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "single",
+  "doc": {
+    "sha": "8221ed854e70b4750e30a5f9f34745b335a93eebf483eb819c0ab4324bcde0c2",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 722,
+    "pages_without_text": []
+  },
+  "request_id": "01bf6fb05c67"
+}

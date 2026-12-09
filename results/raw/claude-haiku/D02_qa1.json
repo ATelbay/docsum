@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "10 620 000 (десять миллионов шестьсот двадцать тысяч) тенге, включая НДС.",
+    "pages": [
+      1
+    ],
+    "quote": "Общая стоимость товара составляет 10 620 000 (десять миллионов шестьсот двадцать тысяч) тенге, включая НДС."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "10 620 000 (десять миллионов шестьсот двадцать тысяч) тенге, включая НДС.",
+      "pages": [
+        1
+      ],
+      "quote": "Общая стоимость товара составляет 10 620 000 (десять миллионов шестьсот двадцать тысяч) тенге, включая НДС.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0042,
+    "prepare": 0.001,
+    "llm": 3.3136,
+    "validate_and_merge": 0.0003,
+    "total": 3.3192
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6159,
+    "output_tokens": 109,
+    "api_retries": 0,
+    "cost_usd": 0.00067,
+    "cost_api_usd": 0.000158
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "92533f988cb3ee4459099b1dd18857bb51fe69fa5cd96345d3db394129932343",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 1292,
+    "pages_without_text": []
+  },
+  "request_id": "f237d81f5a0d"
+}

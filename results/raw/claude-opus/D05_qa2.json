@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Среднее время реакции на заявку составило 3,2 часа при целевом значении 4 часа.",
+    "pages": [
+      1
+    ],
+    "quote": "Среднее время реакции на заявку составило 3,2 часа при целевом значении 4 часа."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Среднее время реакции на заявку составило 3,2 часа при целевом значении 4 часа.",
+      "pages": [
+        1
+      ],
+      "quote": "Среднее время реакции на заявку составило 3,2 часа при целевом значении 4 часа.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-opus-5-5"
+  },
+  "timings": {
+    "extract": 0.0128,
+    "prepare": 0.0017,
+    "llm": 3.8643,
+    "validate_and_merge": 0.0003,
+    "total": 3.8794
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6092,
+    "output_tokens": 88,
+    "api_retries": 0,
+    "cost_usd": 0.026128,
+    "cost_api_usd": 0.00572
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "287b9f063155e49b5623f06652ef891dcbd0a8b93ea9c37dbd87cf949ecb5db2",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 1206,
+    "pages_without_text": []
+  },
+  "request_id": "864576e2578d"
+}

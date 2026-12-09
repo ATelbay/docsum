@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Арендодатель вправе индексировать арендную плату не более чем на 7%, не чаще одного раза в год и с уведомлением Арендатора за 2 месяца.",
+    "pages": [
+      2
+    ],
+    "quote": "Арендодатель вправе индексировать арендную плату не чаще одного раза в год и не более чем на 7%, уведомив Арендатора за 2 месяца."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Арендодатель вправе индексировать арендную плату не более чем на 7%, не чаще одного раза в год и с уведомлением Арендатора за 2 месяца.",
+      "pages": [
+        2
+      ],
+      "quote": "Арендодатель вправе индексировать арендную плату не чаще одного раза в год и не более чем на 7%, уведомив Арендатора за 2 месяца.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-opus-5-5"
+  },
+  "timings": {
+    "extract": 0.0436,
+    "prepare": 0.002,
+    "llm": 3.8737,
+    "validate_and_merge": 0.0004,
+    "total": 3.9199
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6790,
+    "output_tokens": 134,
+    "api_retries": 0,
+    "cost_usd": 0.02984,
+    "cost_api_usd": 0.009432
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "648a4be08dc98c3bd0da8555697f342145c698471d2b20b4522da8d4518d830f",
+    "n_pages": 5,
+    "n_chunks": 5,
+    "n_chars": 2362,
+    "pages_without_text": []
+  },
+  "request_id": "4008470238cc"
+}

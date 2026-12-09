@@ -1,0 +1,49 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "не найдено",
+    "pages": []
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0094,
+    "prepare": 0.001,
+    "llm": 0.0002,
+    "validate_and_merge": 0.0001,
+    "total": 0.0108
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 584,
+    "output_tokens": 9,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "92533f988cb3ee4459099b1dd18857bb51fe69fa5cd96345d3db394129932343",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 1292,
+    "pages_without_text": []
+  },
+  "request_id": "b5358c5021be"
+}

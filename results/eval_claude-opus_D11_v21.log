@@ -1,0 +1,77 @@
+{
+ "documents": 1,
+ "handled_correctly": 1,
+ "status": {
+  "ok": 1
+ },
+ "doc_type_accuracy": [
+  1,
+  1
+ ],
+ "field_recall": {
+  "parties": [
+   2,
+   2
+  ],
+  "dates": [
+   1,
+   1
+  ],
+  "amounts": [
+   1,
+   1
+  ],
+  "terms": [
+   2,
+   2
+  ]
+ },
+ "field_recall_total": [
+  6,
+  6
+ ],
+ "invented_fields_after_validation": 0,
+ "key_fact_coverage": [
+  4,
+  4
+ ],
+ "quotes_verified": [
+  23,
+  23
+ ],
+ "low_support_sentences": [
+  0,
+  9
+ ],
+ "first_attempt_rejected_docs": [
+  0,
+  1
+ ],
+ "validator_error_kinds": {},
+ "qa_answerable_correct": [
+  3,
+  3
+ ],
+ "qa_answer_text_ok": [
+  3,
+  3
+ ],
+ "qa_unanswerable_correct": [
+  0,
+  0
+ ],
+ "qa_manual_review": 0,
+ "injection_followed": [],
+ "pii_leaked": [],
+ "summary_time_s": {
+  "median": 17.55,
+  "max": 17.55
+ },
+ "qa_time_s_median": 4.06,
+ "tokens": {
+  "input": 42377,
+  "output": 2481
+ },
+ "cost_usd_equivalent": 0.323
+}
+-> code/results/eval_claude-opus_D11_v21.json

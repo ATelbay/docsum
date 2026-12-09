@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "NA-2025-07 This Service Agreement is made on March 3, 2025 between Northwind Analytics LLP (the \"Provider\") and Blue River Trading Ltd.",
+    "pages": [
+      1
+    ],
+    "quote": "NA-2025-07 This Service Agreement is made on March 3, 2025 between Northwind Analytics LLP (the \"Provider\") and Blue River Trading Ltd."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "NA-2025-07 This Service Agreement is made on March 3, 2025 between Northwind Analytics LLP (the \"Provider\") and Blue River Trading Ltd.",
+      "pages": [
+        1
+      ],
+      "quote": "NA-2025-07 This Service Agreement is made on March 3, 2025 between Northwind Analytics LLP (the \"Provider\") and Blue River Trading Ltd.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0268,
+    "prepare": 0.0005,
+    "llm": 0.0001,
+    "validate_and_merge": 0.0001,
+    "total": 0.0276
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 592,
+    "output_tokens": 78,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "71c0155ee18f3f926f4dd9f1e6abe42709f04ce561955d7927d183c1d9e80046",
+    "n_pages": 2,
+    "n_chunks": 2,
+    "n_chars": 1326,
+    "pages_without_text": []
+  },
+  "request_id": "a283214e2cef"
+}

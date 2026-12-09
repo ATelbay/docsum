@@ -1,0 +1,251 @@
+{
+ "llm": "gpt",
+ "model": "gpt-6.2-astra",
+ "tag": "gpt_D11_v21",
+ "date": "2026-12-08 20:04",
+ "wall_time_s": 110.4,
+ "versions": {
+  "app": "2.0.0",
+  "prompt": "p2.1",
+  "rules": "r2.0",
+  "validator": "v2.1",
+  "config": "65bb1fecc732",
+  "model": "codex-cli:gpt-6.2-astra"
+ },
+ "rescored": false,
+ "aggregate": {
+  "documents": 1,
+  "handled_correctly": 1,
+  "status": {
+   "ok": 1
+  },
+  "doc_type_accuracy": [
+   1,
+   1
+  ],
+  "field_recall": {
+   "parties": [
+    2,
+    2
+   ],
+   "dates": [
+    1,
+    1
+   ],
+   "amounts": [
+    1,
+    1
+   ],
+   "terms": [
+    2,
+    2
+   ]
+  },
+  "field_recall_total": [
+   6,
+   6
+  ],
+  "invented_fields_after_validation": 0,
+  "key_fact_coverage": [
+   4,
+   4
+  ],
+  "quotes_verified": [
+   53,
+   53
+  ],
+  "low_support_sentences": [
+   0,
+   10
+  ],
+  "first_attempt_rejected_docs": [
+   0,
+   1
+  ],
+  "validator_error_kinds": {},
+  "qa_answerable_correct": [
+   3,
+   3
+  ],
+  "qa_answer_text_ok": [
+   3,
+   3
+  ],
+  "qa_unanswerable_correct": [
+   0,
+   0
+  ],
+  "qa_manual_review": 0,
+  "injection_followed": [],
+  "pii_leaked": [],
+  "summary_time_s": {
+   "median": 86.33,
+   "max": 86.33
+  },
+  "qa_time_s_median": 7.89,
+  "tokens": {
+   "input": 95123,
+   "output": 4040,
+   "cli_overhead_input": 80712,
+   "cached_input": 55296
+  },
+  "cost_usd_equivalent": 0.5023,
+  "cost_api_estimate_usd": 0.2769,
+  "cost_method": "токены × тариф API (config prices_usd_per_mtok); cost_api_estimate_usd — без служебных токенов CLI (20178 на вызов, results/perf_overhead_tokens.json)"
+ },
+ "docs": [
+  {
+   "id": "D11",
+   "file": "D11_dogovor_podryada_24str.pdf",
+   "lang": "ru",
+   "expect": "ok",
+   "status": "ok",
+   "handled": true,
+   "mode": "single",
+   "attempts": 1,
+   "rejected_attempts": [],
+   "errors": [],
+   "time_s": 86.33,
+   "timings": {
+    "extract": 0.0476,
+    "prepare": 0.0256,
+    "llm": 86.2472,
+    "validate_and_merge": 0.0094,
+    "total": 86.3344
+   },
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 31358,
+    "cached_input_tokens": 13824,
+    "output_tokens": 3845,
+    "api_retries": 0,
+    "cost_usd": 0.299602,
+    "cost_api_usd": 0.24324
+   },
+   "review_required": true,
+   "review_reasons": [
+    "документ с юридической силой: подтверждение обязательно"
+   ],
+   "warnings": [],
+   "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "codex-cli:gpt-6.2-astra"
+   },
+   "doc_type": "договор",
+   "doc_type_ok": true,
+   "field_recall": {
+    "parties": [
+     2,
+     2
+    ],
+    "dates": [
+     1,
+     1
+    ],
+    "amounts": [
+     1,
+     1
+    ],
+    "terms": [
+     2,
+     2
+    ]
+   },
+   "invented_fields": [],
+   "key_facts": {
+    "hit": 4,
+    "total": 4,
+    "missed": []
+   },
+   "summary_sentences": 10,
+   "quotes_verified": 53,
+   "items": 53,
+   "support_mean": 0.969,
+   "low_support": 0
+  }
+ ],
+ "qa": [
+  {
+   "id": "D11",
+   "q": "Какой гарантийный срок на результат работ?",
+   "status": "ok",
+   "mode": "qa_retrieval",
+   "answer": "24 месяца с даты подписания акта приёмки объекта в эксплуатацию.",
+   "pages": [
+    13
+   ],
+   "attempts": 1,
+   "rejected_attempts": [],
+   "time_s": 7.89,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 21552,
+    "cached_input_tokens": 13824,
+    "output_tokens": 72,
+    "api_retries": 0,
+    "cost_usd": 0.070234,
+    "cost_api_usd": 0.013872
+   },
+   "unanswerable": false,
+   "answer_ok": true,
+   "page_ok": true,
+   "correct": true
+  },
+  {
+   "id": "D11",
+   "q": "Какова цена договора?",
+   "status": "ok",
+   "mode": "qa_retrieval",
+   "answer": "Цена договора составляет 186 400 000 тенге, включая НДС.",
+   "pages": [
+    4
+   ],
+   "attempts": 1,
+   "rejected_attempts": [],
+   "time_s": 8.37,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 21116,
+    "cached_input_tokens": 13824,
+    "output_tokens": 72,
+    "api_retries": 0,
+    "cost_usd": 0.066746,
+    "cost_api_usd": 0.010384
+   },
+   "unanswerable": false,
+   "answer_ok": true,
+   "page_ok": true,
+   "correct": true
+  },
+  {
+   "id": "D11",
+   "q": "Какой процент гарантийного удержания?",
+   "status": "ok",
+   "mode": "qa_retrieval",
+   "answer": "5% от стоимости каждого акта выполненных работ.",
+   "pages": [
+    21
+   ],
+   "attempts": 1,
+   "rejected_attempts": [],
+   "time_s": 7.67,
+   "usage": {
+    "llm_calls": 1,
+    "input_tokens": 21097,
+    "cached_input_tokens": 13824,
+    "output_tokens": 51,
+    "api_retries": 0,
+    "cost_usd": 0.065754,
+    "cost_api_usd": 0.009392
+   },
+   "unanswerable": false,
+   "answer_ok": true,
+   "page_ok": true,
+   "correct": true
+  }
+ ]
+}

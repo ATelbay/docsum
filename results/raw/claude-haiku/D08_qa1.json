@@ -1,0 +1,68 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Срок подготовки апрельского аналитического отчёта просят продлить с 30 апреля 2025 г. до 15 мая 2025 г.",
+    "pages": [
+      1
+    ],
+    "quote": "the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Срок подготовки апрельского аналитического отчёта просят продлить с 30 апреля 2025 г. до 15 мая 2025 г.",
+      "pages": [
+        1
+      ],
+      "quote": "the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.12,
+      "low_support": true
+    }
+  ],
+  "review_required": true,
+  "review_reasons": [
+    "есть утверждения с низкой опорой на текст источника"
+  ],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0002,
+    "prepare": 0.0008,
+    "llm": 3.8177,
+    "validate_and_merge": 0.0004,
+    "total": 3.8193
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5861,
+    "output_tokens": 103,
+    "api_retries": 0,
+    "cost_usd": 0.000638,
+    "cost_api_usd": 0.000125
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "8221ed854e70b4750e30a5f9f34745b335a93eebf483eb819c0ab4324bcde0c2",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 722,
+    "pages_without_text": []
+  },
+  "request_id": "948ce9b149c1"
+}

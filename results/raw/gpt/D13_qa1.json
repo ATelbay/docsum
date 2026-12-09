@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "650 000 тенге в месяц.",
+    "pages": [
+      1
+    ],
+    "quote": "Должностной оклад по новой должности — 650 000 тенге в месяц."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "650 000 тенге в месяц.",
+      "pages": [
+        1
+      ],
+      "quote": "Должностной оклад по новой должности — 650 000 тенге в месяц.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "codex-cli:gpt-6.2-astra"
+  },
+  "timings": {
+    "extract": 0.0003,
+    "prepare": 0.001,
+    "llm": 7.5259,
+    "validate_and_merge": 0.0004,
+    "total": 7.5279
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 20640,
+    "output_tokens": 42,
+    "api_retries": 0,
+    "cost_usd": 0.1668,
+    "cost_api_usd": 0.005376
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "1009481c31479f12c2620511306bb45ad9e61cef6a631a2b0c01057487812278",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 573,
+    "pages_without_text": []
+  },
+  "request_id": "09ad9a0ccdbb"
+}

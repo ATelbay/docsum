@@ -1,0 +1,11 @@
+.venv
+data
+logs
+results
+evaluation
+tests
+scripts
+data_prep
+demo
+**/__pycache__
+*.md

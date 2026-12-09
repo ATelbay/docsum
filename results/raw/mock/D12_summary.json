@@ -1,0 +1,35 @@
+{
+  "status": "rejected_input",
+  "result": null,
+  "errors": [
+    "В PDF нет текстового слоя (скан); нужен OCR"
+  ],
+  "attempts": 0,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "scan_no_text",
+  "evidence": [],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0197,
+    "total": 0.0197
+  },
+  "usage": {},
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "",
+  "doc": {
+    "sha": "7608d516a027180d00f24b3a01fdc8a237e65594aff243542e16c9917afe0dde"
+  },
+  "request_id": "078cf1f36e73"
+}

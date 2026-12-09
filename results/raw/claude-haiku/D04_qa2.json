@@ -1,0 +1,68 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Стоимость второго этапа работ в документе не указана; речь идёт только о переносе срока завершения с 30.05.2025 на 16.06.2025.",
+    "pages": [
+      1
+    ],
+    "quote": "срок завершения работ по второму этапу модернизации складской системы переносится с 30.05.2025 на 16.06.2025"
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Стоимость второго этапа работ в документе не указана; речь идёт только о переносе срока завершения с 30.05.2025 на 16.06.2025.",
+      "pages": [
+        1
+      ],
+      "quote": "срок завершения работ по второму этапу модернизации складской системы переносится с 30.05.2025 на 16.06.2025",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.46,
+      "low_support": true
+    }
+  ],
+  "review_required": true,
+  "review_reasons": [
+    "есть утверждения с низкой опорой на текст источника"
+  ],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0001,
+    "prepare": 0.0006,
+    "llm": 3.2671,
+    "validate_and_merge": 0.0003,
+    "total": 3.2683
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5932,
+    "output_tokens": 116,
+    "api_retries": 0,
+    "cost_usd": 0.000651,
+    "cost_api_usd": 0.000139
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "abc52b6f1cc3547bd294e012a4a648ff47db3f30da29fc4dc4644ab76901ab5c",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 860,
+    "pages_without_text": []
+  },
+  "request_id": "8430a050f28b"
+}

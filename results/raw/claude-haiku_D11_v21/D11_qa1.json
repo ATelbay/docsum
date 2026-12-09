@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "24 месяца с даты подписания акта приёмки объекта в эксплуатацию.",
+    "pages": [
+      13
+    ],
+    "quote": "Гарантийный срок на результат работ составляет 24 месяца с даты подписания акта приёмки объекта в эксплуатацию."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "24 месяца с даты подписания акта приёмки объекта в эксплуатацию.",
+      "pages": [
+        13
+      ],
+      "quote": "Гарантийный срок на результат работ составляет 24 месяца с даты подписания акта приёмки объекта в эксплуатацию.",
+      "quote_page": 13,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0275,
+    "prepare": 0.0296,
+    "llm": 4.8103,
+    "validate_and_merge": 0.0006,
+    "total": 4.8683
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 7212,
+    "output_tokens": 97,
+    "api_retries": 0,
+    "cost_usd": 0.00077,
+    "cost_api_usd": 0.000257
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_retrieval",
+  "doc": {
+    "sha": "edd4454ef19f0c4bf8f91329d3caa3ee3acfe232df59b5635047055aaddccff9",
+    "n_pages": 24,
+    "n_chunks": 41,
+    "n_chars": 40401,
+    "pages_without_text": []
+  },
+  "request_id": "b78f6fee0e35"
+}

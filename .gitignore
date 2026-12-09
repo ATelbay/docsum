@@ -1,0 +1,9 @@
+# окружение и данные запуска
+.venv/
+/data/
+/logs/
+# служебные файлы Python и системы
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

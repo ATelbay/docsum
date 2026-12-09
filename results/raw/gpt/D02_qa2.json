@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "120 т",
+    "pages": [
+      1
+    ],
+    "quote": "Цемент М500 | 120 т"
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "120 т",
+      "pages": [
+        1
+      ],
+      "quote": "Цемент М500 | 120 т",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "codex-cli:gpt-6.2-astra"
+  },
+  "timings": {
+    "extract": 0.011,
+    "prepare": 0.002,
+    "llm": 6.4689,
+    "validate_and_merge": 0.0006,
+    "total": 6.4828
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 20877,
+    "output_tokens": 26,
+    "api_retries": 0,
+    "cost_usd": 0.168056,
+    "cost_api_usd": 0.006632
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "92533f988cb3ee4459099b1dd18857bb51fe69fa5cd96345d3db394129932343",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 1292,
+    "pages_without_text": []
+  },
+  "request_id": "ef22638c9af4"
+}

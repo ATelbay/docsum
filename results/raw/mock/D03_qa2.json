@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Арендная плата вносится ежемесячно не позднее 5 числа текущего месяца.",
+    "pages": [
+      2
+    ],
+    "quote": "Арендная плата вносится ежемесячно не позднее 5 числа текущего месяца."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Арендная плата вносится ежемесячно не позднее 5 числа текущего месяца.",
+      "pages": [
+        2
+      ],
+      "quote": "Арендная плата вносится ежемесячно не позднее 5 числа текущего месяца.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0212,
+    "prepare": 0.0016,
+    "llm": 0.0003,
+    "validate_and_merge": 0.0002,
+    "total": 0.0233
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 855,
+    "output_tokens": 45,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "648a4be08dc98c3bd0da8555697f342145c698471d2b20b4522da8d4518d830f",
+    "n_pages": 5,
+    "n_chunks": 5,
+    "n_chars": 2362,
+    "pages_without_text": []
+  },
+  "request_id": "6cdb18f40f07"
+}

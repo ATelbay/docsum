@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "После юриста документ утверждает руководитель подразделения.",
+    "pages": [
+      1
+    ],
+    "quote": "После юриста документ утверждает руководитель подразделения."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "После юриста документ утверждает руководитель подразделения.",
+      "pages": [
+        1
+      ],
+      "quote": "После юриста документ утверждает руководитель подразделения.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.0",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "aee5fc713f73",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0001,
+    "prepare": 0.0006,
+    "llm": 3.4739,
+    "validate_and_merge": 0.0002,
+    "total": 3.4749
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5855,
+    "output_tokens": 59,
+    "api_retries": 0,
+    "cost_usd": 0.000615,
+    "cost_api_usd": 0.000102
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "9ccb33e06044ea505f623f68e0718187eddba57a35e5180b2197ed3636154c63",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 851,
+    "pages_without_text": []
+  },
+  "request_id": "64b9463f4fa9"
+}

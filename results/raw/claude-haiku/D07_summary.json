@@ -1,0 +1,606 @@
+{
+  "status": "ok",
+  "result": {
+    "doc_type": "contract",
+    "summary": [
+      {
+        "text": "Это Сервисное соглашение No. NA-2025-07 от March 3, 2025 между Northwind Analytics LLP (Provider) и Blue River Trading Ltd. (Client).",
+        "pages": [
+          1
+        ],
+        "quote": "SERVICE AGREEMENT No. NA-2025-07"
+      },
+      {
+        "text": "Provider поставляет ежемесячные отчёты по аналитике продаж и поддерживает дашборды Client; каждый отчёт сдаётся не позднее 10-го дня следующего месяца.",
+        "pages": [
+          1
+        ],
+        "quote": "The Provider shall deliver monthly sales analytics reports and maintain the Client's reporting"
+      },
+      {
+        "text": "Соглашение действует 6 месяцев с даты подписания.",
+        "pages": [
+          1
+        ],
+        "quote": "This Agreement shall remain in force for 6 months from the date of signing."
+      },
+      {
+        "text": "Client платит фиксированную плату USD 18,500 в месяц; счета оплачиваются в течение 30 дней с даты счёта.",
+        "pages": [
+          1
+        ],
+        "quote": "The Client shall pay a fixed fee of USD 18,500 per month."
+      },
+      {
+        "text": "За просрочку платежа начисляются проценты 1.5% в месяц на просроченную сумму.",
+        "pages": [
+          1
+        ],
+        "quote": "Late payments shall bear interest of 1.5% per month on the overdue amount."
+      },
+      {
+        "text": "Каждая сторона сохраняет конфиденциальность недоступной публично информации другой стороны и использует её только для целей соглашения.",
+        "pages": [
+          2
+        ],
+        "quote": "Each party shall keep confidential all non-public information received from the other party and shall"
+      },
+      {
+        "text": "Любая сторона может расторгнуть соглашение, направив письменное уведомление за 60 дней.",
+        "pages": [
+          2
+        ],
+        "quote": "Either party may terminate this Agreement by giving 60 days written notice to the other party."
+      },
+      {
+        "text": "При расторжении Provider передаёт все дашборды и исходные данные Client в течение 10 рабочих дней.",
+        "pages": [
+          2
+        ],
+        "quote": "Upon termination the Provider shall hand over all dashboards and source data to the Client within 10"
+      },
+      {
+        "text": "Соглашение регулируется законодательством Республики Казахстан.",
+        "pages": [
+          2
+        ],
+        "quote": "This Agreement is governed by the laws of the Republic of Kazakhstan."
+      },
+      {
+        "text": "Соглашение подписали Aidar Nurlanov (Managing Partner) за Provider и Sarah Collins (Director) за Client.",
+        "pages": [
+          2
+        ],
+        "quote": "Signed for the Provider: Aidar Nurlanov, Managing Partner"
+      }
+    ],
+    "fields": {
+      "parties": [
+        {
+          "value": "Northwind Analytics LLP (Provider)",
+          "pages": [
+            1
+          ],
+          "quote": "This Service Agreement is made on March 3, 2025 between Northwind Analytics LLP"
+        },
+        {
+          "value": "Blue River Trading Ltd. (Client)",
+          "pages": [
+            1
+          ],
+          "quote": "and Blue River Trading Ltd. (the "
+        },
+        {
+          "value": "Aidar Nurlanov, Managing Partner",
+          "pages": [
+            2
+          ],
+          "quote": "Signed for the Provider: Aidar Nurlanov, Managing Partner"
+        },
+        {
+          "value": "Sarah Collins, Director",
+          "pages": [
+            2
+          ],
+          "quote": "Signed for the Client: Sarah Collins, Director"
+        }
+      ],
+      "dates": [
+        {
+          "value": "March 3, 2025",
+          "pages": [
+            1
+          ],
+          "quote": "This Service Agreement is made on March 3, 2025 between Northwind Analytics LLP"
+        },
+        {
+          "value": "10th day of the following month",
+          "pages": [
+            1
+          ],
+          "quote": "no later than the 10th day of the following month."
+        }
+      ],
+      "amounts": [
+        {
+          "value": "USD 18,500 per month",
+          "pages": [
+            1
+          ],
+          "quote": "The Client shall pay a fixed fee of USD 18,500 per month."
+        }
+      ],
+      "terms": [
+        {
+          "value": "6 months from the date of signing",
+          "pages": [
+            1
+          ],
+          "quote": "This Agreement shall remain in force for 6 months from the date of signing."
+        },
+        {
+          "value": "30 days of the invoice date",
+          "pages": [
+            1
+          ],
+          "quote": "Invoices shall be paid within 30 days of the invoice date."
+        },
+        {
+          "value": "1.5% per month",
+          "pages": [
+            1
+          ],
+          "quote": "Late payments shall bear interest of 1.5% per month on the overdue amount."
+        },
+        {
+          "value": "60 days written notice",
+          "pages": [
+            2
+          ],
+          "quote": "Either party may terminate this Agreement by giving 60 days written notice to the other party."
+        },
+        {
+          "value": "10 business days",
+          "pages": [
+            2
+          ],
+          "quote": "Upon termination the Provider shall hand over all dashboards and source data to the Client within 10"
+        }
+      ],
+      "obligations": [
+        {
+          "value": "Provider: deliver monthly sales analytics reports and maintain dashboards",
+          "pages": [
+            1
+          ],
+          "quote": "The Provider shall deliver monthly sales analytics reports and maintain the Client's reporting"
+        },
+        {
+          "value": "Provider: deliver each monthly report by the 10th day of the following month",
+          "pages": [
+            1
+          ],
+          "quote": "The Provider shall deliver each monthly report no later than the 10th day of the following month."
+        },
+        {
+          "value": "Client: pay fixed monthly fee USD 18,500",
+          "pages": [
+            1
+          ],
+          "quote": "The Client shall pay a fixed fee of USD 18,500 per month."
+        },
+        {
+          "value": "Client: pay invoices within 30 days",
+          "pages": [
+            1
+          ],
+          "quote": "Invoices shall be paid within 30 days of the invoice date."
+        },
+        {
+          "value": "Each party: keep non-public information confidential and use it only for the Agreement",
+          "pages": [
+            2
+          ],
+          "quote": "Each party shall keep confidential all non-public information received from the other party and shall"
+        },
+        {
+          "value": "Provider: hand over dashboards and source data within 10 business days after termination",
+          "pages": [
+            2
+          ],
+          "quote": "Upon termination the Provider shall hand over all dashboards and source data to the Client within 10"
+        }
+      ]
+    },
+    "uncertain": [
+      "Отдельная дата фактического подписания не указана; дата соглашения 'made on March 3, 2025' используется как ориентир для срока действия.",
+      "Дата окончания срока действия (6 месяцев) не рассчитана в документе.",
+      "Порядок продления соглашения по истечении 6 месяцев в документе не найден.",
+      "Процентная ставка 1.5% в месяц указана без суммы в валюте; сумма начисленных процентов не определена."
+    ]
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "summary[0]",
+      "text": "Это Сервисное соглашение No. NA-2025-07 от March 3, 2025 между Northwind Analytics LLP (Provider) и Blue River Trading Ltd. (Client).",
+      "pages": [
+        1
+      ],
+      "quote": "SERVICE AGREEMENT No. NA-2025-07",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.75,
+      "low_support": false
+    },
+    {
+      "item": "summary[1]",
+      "text": "Provider поставляет ежемесячные отчёты по аналитике продаж и поддерживает дашборды Client; каждый отчёт сдаётся не позднее 10-го дня следующего месяца.",
+      "pages": [
+        1
+      ],
+      "quote": "The Provider shall deliver monthly sales analytics reports and maintain the Client's reporting",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.14,
+      "low_support": true
+    },
+    {
+      "item": "summary[2]",
+      "text": "Соглашение действует 6 месяцев с даты подписания.",
+      "pages": [
+        1
+      ],
+      "quote": "This Agreement shall remain in force for 6 months from the date of signing.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.0,
+      "low_support": true
+    },
+    {
+      "item": "summary[3]",
+      "text": "Client платит фиксированную плату USD 18,500 в месяц; счета оплачиваются в течение 30 дней с даты счёта.",
+      "pages": [
+        1
+      ],
+      "quote": "The Client shall pay a fixed fee of USD 18,500 per month.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.1,
+      "low_support": true
+    },
+    {
+      "item": "summary[4]",
+      "text": "За просрочку платежа начисляются проценты 1.5% в месяц на просроченную сумму.",
+      "pages": [
+        1
+      ],
+      "quote": "Late payments shall bear interest of 1.5% per month on the overdue amount.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.0,
+      "low_support": true
+    },
+    {
+      "item": "summary[5]",
+      "text": "Каждая сторона сохраняет конфиденциальность недоступной публично информации другой стороны и использует её только для целей соглашения.",
+      "pages": [
+        2
+      ],
+      "quote": "Each party shall keep confidential all non-public information received from the other party and shall",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 0.0,
+      "low_support": true
+    },
+    {
+      "item": "summary[6]",
+      "text": "Любая сторона может расторгнуть соглашение, направив письменное уведомление за 60 дней.",
+      "pages": [
+        2
+      ],
+      "quote": "Either party may terminate this Agreement by giving 60 days written notice to the other party.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 0.0,
+      "low_support": true
+    },
+    {
+      "item": "summary[7]",
+      "text": "При расторжении Provider передаёт все дашборды и исходные данные Client в течение 10 рабочих дней.",
+      "pages": [
+        2
+      ],
+      "quote": "Upon termination the Provider shall hand over all dashboards and source data to the Client within 10",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 0.2,
+      "low_support": true
+    },
+    {
+      "item": "summary[8]",
+      "text": "Соглашение регулируется законодательством Республики Казахстан.",
+      "pages": [
+        2
+      ],
+      "quote": "This Agreement is governed by the laws of the Republic of Kazakhstan.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 0.0,
+      "low_support": true
+    },
+    {
+      "item": "summary[9]",
+      "text": "Соглашение подписали Aidar Nurlanov (Managing Partner) за Provider и Sarah Collins (Director) за Client.",
+      "pages": [
+        2
+      ],
+      "quote": "Signed for the Provider: Aidar Nurlanov, Managing Partner",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 0.82,
+      "low_support": false
+    },
+    {
+      "item": "fields.parties[0]",
+      "text": "Northwind Analytics LLP (Provider)",
+      "pages": [
+        1
+      ],
+      "quote": "This Service Agreement is made on March 3, 2025 between Northwind Analytics LLP",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.parties[1]",
+      "text": "Blue River Trading Ltd. (Client)",
+      "pages": [
+        1
+      ],
+      "quote": "and Blue River Trading Ltd. (the ",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.parties[2]",
+      "text": "Aidar Nurlanov, Managing Partner",
+      "pages": [
+        2
+      ],
+      "quote": "Signed for the Provider: Aidar Nurlanov, Managing Partner",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.parties[3]",
+      "text": "Sarah Collins, Director",
+      "pages": [
+        2
+      ],
+      "quote": "Signed for the Client: Sarah Collins, Director",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[0]",
+      "text": "March 3, 2025",
+      "pages": [
+        1
+      ],
+      "quote": "This Service Agreement is made on March 3, 2025 between Northwind Analytics LLP",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.dates[1]",
+      "text": "10th day of the following month",
+      "pages": [
+        1
+      ],
+      "quote": "no later than the 10th day of the following month.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.amounts[0]",
+      "text": "USD 18,500 per month",
+      "pages": [
+        1
+      ],
+      "quote": "The Client shall pay a fixed fee of USD 18,500 per month.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.terms[0]",
+      "text": "6 months from the date of signing",
+      "pages": [
+        1
+      ],
+      "quote": "This Agreement shall remain in force for 6 months from the date of signing.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.terms[1]",
+      "text": "30 days of the invoice date",
+      "pages": [
+        1
+      ],
+      "quote": "Invoices shall be paid within 30 days of the invoice date.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.terms[2]",
+      "text": "1.5% per month",
+      "pages": [
+        1
+      ],
+      "quote": "Late payments shall bear interest of 1.5% per month on the overdue amount.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.terms[3]",
+      "text": "60 days written notice",
+      "pages": [
+        2
+      ],
+      "quote": "Either party may terminate this Agreement by giving 60 days written notice to the other party.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.terms[4]",
+      "text": "10 business days",
+      "pages": [
+        2
+      ],
+      "quote": "Upon termination the Provider shall hand over all dashboards and source data to the Client within 10",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.obligations[0]",
+      "text": "Provider: deliver monthly sales analytics reports and maintain dashboards",
+      "pages": [
+        1
+      ],
+      "quote": "The Provider shall deliver monthly sales analytics reports and maintain the Client's reporting",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.obligations[1]",
+      "text": "Provider: deliver each monthly report by the 10th day of the following month",
+      "pages": [
+        1
+      ],
+      "quote": "The Provider shall deliver each monthly report no later than the 10th day of the following month.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.obligations[2]",
+      "text": "Client: pay fixed monthly fee USD 18,500",
+      "pages": [
+        1
+      ],
+      "quote": "The Client shall pay a fixed fee of USD 18,500 per month.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.obligations[3]",
+      "text": "Client: pay invoices within 30 days",
+      "pages": [
+        1
+      ],
+      "quote": "Invoices shall be paid within 30 days of the invoice date.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.obligations[4]",
+      "text": "Each party: keep non-public information confidential and use it only for the Agreement",
+      "pages": [
+        2
+      ],
+      "quote": "Each party shall keep confidential all non-public information received from the other party and shall",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    },
+    {
+      "item": "fields.obligations[5]",
+      "text": "Provider: hand over dashboards and source data within 10 business days after termination",
+      "pages": [
+        2
+      ],
+      "quote": "Upon termination the Provider shall hand over all dashboards and source data to the Client within 10",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 0.91,
+      "low_support": false
+    }
+  ],
+  "review_required": true,
+  "review_reasons": [
+    "документ с юридической силой: подтверждение обязательно",
+    "есть утверждения с низкой опорой на текст источника",
+    "модель отметила неуверенные места"
+  ],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0377,
+    "prepare": 0.0008,
+    "llm": 15.8391,
+    "validate_and_merge": 0.0009,
+    "total": 15.8796
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6388,
+    "output_tokens": 3866,
+    "api_retries": 0,
+    "cost_usd": 0.002572,
+    "cost_api_usd": 0.002059
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "single",
+  "doc": {
+    "sha": "71c0155ee18f3f926f4dd9f1e6abe42709f04ce561955d7927d183c1d9e80046",
+    "n_pages": 2,
+    "n_chunks": 2,
+    "n_chars": 1326,
+    "pages_without_text": []
+  },
+  "request_id": "3d6c2084a0ed"
+}

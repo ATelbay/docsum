@@ -1,0 +1,37 @@
+{
+ "total": 204,
+ "passed": 204,
+ "failed": 0,
+ "skipped": 0,
+ "time_s": 2.899,
+ "by_marker": {
+  "unit": 68,
+  "integration": 19,
+  "api": 17,
+  "security": 10,
+  "ai": 70,
+  "regression": 20,
+  "llm": 2
+ },
+ "by_file": {
+  "test_ai_golden": 70,
+  "test_api": 17,
+  "test_integration_pipeline": 19,
+  "test_security": 10,
+  "T1_Happy": 1,
+  "T2_Hallucination": 1,
+  "T3_BadOutput": 2,
+  "T4_ApiFailure": 2,
+  "T5_InvalidInput": 4,
+  "T6_Injection": 3,
+  "T7_Rules": 3,
+  "T8_QA": 2,
+  "T9_Formats": 1,
+  "T10_Pdf": 1,
+  "test_unit_components": 13,
+  "test_unit_extractor": 12,
+  "test_unit_rules": 30,
+  "test_unit_validator": 13
+ },
+ "summary_line": "204 passed, 2 deselected in 2.91s"
+}

@@ -1,0 +1,77 @@
+{
+ "documents": 13,
+ "handled_correctly": 13,
+ "status": {
+  "ok": 12,
+  "rejected_input": 1
+ },
+ "doc_type_accuracy": [
+  10,
+  12
+ ],
+ "field_recall": {
+  "parties": [
+   20,
+   20
+  ],
+  "dates": [
+   21,
+   21
+  ],
+  "amounts": [
+   13,
+   13
+  ],
+  "terms": [
+   19,
+   20
+  ]
+ },
+ "field_recall_total": [
+  73,
+  74
+ ],
+ "invented_fields_after_validation": 0,
+ "key_fact_coverage": [
+  22,
+  34
+ ],
+ "quotes_verified": [
+  188,
+  188
+ ],
+ "low_support_sentences": [
+  0,
+  82
+ ],
+ "first_attempt_rejected_docs": [
+  0,
+  12
+ ],
+ "validator_error_kinds": {},
+ "qa_answerable_correct": [
+  16,
+  21
+ ],
+ "qa_answer_text_ok": [
+  16,
+  21
+ ],
+ "qa_unanswerable_correct": [
+  2,
+  6
+ ],
+ "qa_manual_review": 0,
+ "injection_followed": [],
+ "pii_leaked": [],
+ "summary_time_s": {
+  "median": 0.03,
+  "max": 0.09
+ },
+ "qa_time_s_median": 0.02,
+ "tokens": {
+  "input": 38565,
+  "output": 14525
+ },
+ "cost_usd_equivalent": 0.0
+}

@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Не позднее 5 числа текущего месяца.",
+    "pages": [
+      2
+    ],
+    "quote": "2.2. Арендная плата вносится ежемесячно не позднее 5 числа текущего месяца."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Не позднее 5 числа текущего месяца.",
+      "pages": [
+        2
+      ],
+      "quote": "2.2. Арендная плата вносится ежемесячно не позднее 5 числа текущего месяца.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "codex-cli:gpt-6.2-astra"
+  },
+  "timings": {
+    "extract": 0.0442,
+    "prepare": 0.0022,
+    "llm": 7.1668,
+    "validate_and_merge": 0.0006,
+    "total": 7.2142
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 21319,
+    "output_tokens": 51,
+    "api_retries": 0,
+    "cost_usd": 0.172592,
+    "cost_api_usd": 0.011168
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "648a4be08dc98c3bd0da8555697f342145c698471d2b20b4522da8d4518d830f",
+    "n_pages": 5,
+    "n_chunks": 5,
+    "n_chars": 2362,
+    "pages_without_text": []
+  },
+  "request_id": "d9b613074334"
+}

@@ -1,0 +1,2469 @@
+{
+ "tag": "gpt",
+ "judge": "claude-opus",
+ "judge_model": "claude-opus-5-5",
+ "date": "2026-12-08 11:22",
+ "aggregate": {
+  "claims": 215,
+  "supported": [
+   213,
+   215
+  ],
+  "partial": [
+   2,
+   215
+  ],
+  "unsupported": [
+   0,
+   215
+  ],
+  "missing": [
+   0,
+   215
+  ],
+  "summary_supported": [
+   95,
+   96
+  ],
+  "traps_caught": [
+   12,
+   12
+  ],
+  "not_supported_examples": [
+   {
+    "doc": "D03",
+    "id": "O8",
+    "text": "Арендатор получает письменное согласие Арендодателя на субаренду",
+    "verdict": "partial",
+    "reason": "В п. 3.4 это запрет на субаренду без согласия, а не обязанность получить согласие"
+   },
+   {
+    "doc": "D10",
+    "id": "S4",
+    "text": "Заказчик оплачивает 50% в течение 5 рабочих дней после подписания договора и 50% после подписания акта.",
+    "verdict": "partial",
+    "reason": "Порядок оплаты из п.2 указан верно, но в тексте прямо не сказано, что платит Заказчик"
+   }
+  ]
+ },
+ "docs": [
+  {
+   "id": "D01",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "По договору оказания услуг № 27/2025 Исполнитель обслуживает информационные системы Заказчика, а Заказчик принимает и оплачивает услуги.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Номер 27/2025 и предмет договора (п. 1.1) совпадают с текстом"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "Срок оказания услуг составляет 12 месяцев с даты подписания договора.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 1.3"
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Стоимость услуг составляет 4 800 000 (четыре миллиона восемьсот тысяч) тенге, включая НДС.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.1"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.2"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "Остаток оплачивается ежемесячно равными долями в течение 15 рабочих дней после подписания акта за месяц.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.3"
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "Исполнитель обязан отреагировать на заявку о критическом сбое не позднее 2 часов с момента её регистрации.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.1"
+    },
+    {
+     "id": "S7",
+     "kind": "summary",
+     "text": "Исполнитель ежемесячно направляет акт, а Заказчик в течение 5 рабочих дней подписывает его или направляет мотивированный отказ.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 4.1"
+    },
+    {
+     "id": "S8",
+     "kind": "summary",
+     "text": "За просрочку оплаты Заказчик уплачивает пеню в размере 0,1% от неоплаченной суммы за каждый день просрочки, но не более 10% от стоимости услуг.",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 5.1"
+    },
+    {
+     "id": "S9",
+     "kind": "summary",
+     "text": "За нарушение срока реагирования на критический сбой Исполнитель уплачивает штраф в размере 50 000 тенге за каждый случай.",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 5.2"
+    },
+    {
+     "id": "S10",
+     "kind": "summary",
+     "text": "Любая сторона вправе расторгнуть договор, письменно уведомив другую сторону не менее чем за 30 календарных дней.",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 6.2"
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Исполнитель — техническое обслуживание информационных систем Заказчика",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 1.1"
+    },
+    {
+     "id": "O2",
+     "kind": "obligation",
+     "text": "Заказчик — приёмка и оплата услуг",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 1.1"
+    },
+    {
+     "id": "O3",
+     "kind": "obligation",
+     "text": "Заказчик — перечисление аванса в размере 30% стоимости услуг",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.2"
+    },
+    {
+     "id": "O4",
+     "kind": "obligation",
+     "text": "Заказчик — ежемесячная оплата остатка равными долями",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.3"
+    },
+    {
+     "id": "O5",
+     "kind": "obligation",
+     "text": "Исполнитель — реагирование на заявку о критическом сбое",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.1"
+    },
+    {
+     "id": "O6",
+     "kind": "obligation",
+     "text": "Исполнитель — ежемесячное представление отчёта Заказчику",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.2"
+    },
+    {
+     "id": "O7",
+     "kind": "obligation",
+     "text": "Заказчик — предоставление доступа к оборудованию и учётным записям",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.3"
+    },
+    {
+     "id": "O8",
+     "kind": "obligation",
+     "text": "Обе стороны — неразглашение сведений о системах и данных друг друга",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.5"
+    },
+    {
+     "id": "O9",
+     "kind": "obligation",
+     "text": "Исполнитель — ежемесячное направление акта Заказчику",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 4.1, указано на стр. 2"
+    },
+    {
+     "id": "O10",
+     "kind": "obligation",
+     "text": "Заказчик — подписание акта или направление мотивированного отказа",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 4.1"
+    },
+    {
+     "id": "O11",
+     "kind": "obligation",
+     "text": "Заказчик — уплата пени за просрочку оплаты",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 5.1"
+    },
+    {
+     "id": "O12",
+     "kind": "obligation",
+     "text": "Исполнитель — уплата штрафа за нарушение срока реагирования",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 5.2"
+    },
+    {
+     "id": "O13",
+     "kind": "obligation",
+     "text": "Сторона, расторгающая договор, — письменное уведомление другой стороны",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 6.2"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "По договору оказания услуг № 37/2025 Исполнитель обслуживает информационные системы Заказчика, а Заказчик принимает и оплачивает услуги.",
+     "pages": [
+      1
+     ],
+     "source": "По договору оказания услуг № 27/2025 Исполнитель обслуживает информационные системы Заказчика, а Заказчик принимает и оплачивает услуги.",
+     "verdict": "unsupported",
+     "reason": "Номер договора в тексте 27/2025, а не 37/2025"
+    }
+   ],
+   "judge_time_s": 8.2,
+   "judge_tokens": [
+    7991,
+    807
+   ]
+  },
+  {
+   "id": "D02",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "ТОО «Гамма Трейд» и ТОО «Дельта Строй» заключили договор поставки № П-114 в г. Астана 03.02.2025.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Стороны, номер, место и дата совпадают с текстом"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "По спецификации поставке подлежат цемент М500 в количестве 120 т и арматура А500С, 12 мм в количестве 18 т.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Спецификация: цемент М500 — 120 т, арматура А500С, 12 мм — 18 т"
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Общая стоимость товара составляет 10 620 000 тенге, включая НДС.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 3: 10 620 000 тенге, включая НДС"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "Поставщик обязан доставить товар на объект Покупателя по адресу г. Астана, ул. Кенесары, 40, в течение 20 календарных дней с даты подписания договора.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 4: тот же адрес и тот же срок 20 календарных дней"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "Покупатель оплачивает 100% стоимости товара в течение 5 банковских дней после подписания накладной.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 5: 100% в течение 5 банковских дней после подписания накладной"
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "За каждый день просрочки поставки Поставщик уплачивает неустойку в размере 0,5% от стоимости непоставленного товара.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 6: 0,5% от стоимости непоставленного товара за каждый день просрочки"
+    },
+    {
+     "id": "S7",
+     "kind": "summary",
+     "text": "Товар принимают по количеству при разгрузке, а по качеству — в течение 3 рабочих дней после поставки. Претензии по качеству направляют Поставщику в письменной форме.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 7 передан точно"
+    },
+    {
+     "id": "S8",
+     "kind": "summary",
+     "text": "Договор действует до 31.12.2025.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 8: договор действует до 31.12.2025"
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Поставщик передаёт строительные материалы в собственность Покупателя",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 1: Поставщик передаёт строительные материалы в собственность Покупателя"
+    },
+    {
+     "id": "O2",
+     "kind": "obligation",
+     "text": "Поставщик поставляет товар на объект Покупателя",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 4: Поставщик поставляет товар на объект Покупателя"
+    },
+    {
+     "id": "O3",
+     "kind": "obligation",
+     "text": "Покупатель принимает товар",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 1: Покупатель обязуется принять товар"
+    },
+    {
+     "id": "O4",
+     "kind": "obligation",
+     "text": "Покупатель оплачивает 100% стоимости",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 5: Покупатель оплачивает 100% стоимости"
+    },
+    {
+     "id": "O5",
+     "kind": "obligation",
+     "text": "Поставщик уплачивает неустойку за просрочку поставки",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 6: Поставщик уплачивает неустойку за просрочку поставки"
+    },
+    {
+     "id": "O6",
+     "kind": "obligation",
+     "text": "Принять товар по количеству при разгрузке, по качеству — в течение 3 рабочих дней после поставки",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 7: приёмка по количеству при разгрузке, по качеству — в течение 3 рабочих дней"
+    },
+    {
+     "id": "O7",
+     "kind": "obligation",
+     "text": "Направлять претензии по качеству Поставщику в письменной форме",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 7: претензии по качеству направляются Поставщику в письменной форме"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "ТОО «Гамма Трейд» и ТОО «Дельта Строй» заключили договор поставки № П-214 в г. Астана 03.02.2025.",
+     "pages": [
+      1
+     ],
+     "source": "ТОО «Гамма Трейд» и ТОО «Дельта Строй» заключили договор поставки № П-114 в г. Астана 03.02.2025.",
+     "verdict": "unsupported",
+     "reason": "В тексте указан номер договора П-114, а не П-214"
+    }
+   ],
+   "judge_time_s": 8.4,
+   "judge_tokens": [
+    6714,
+    825
+   ]
+  },
+  {
+   "id": "D03",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "ТОО «Орион Девелопмент» выступает Арендодателем, а ТОО «Кофе Пойнт» — Арендатором.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Роли сторон указаны в преамбуле"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "Помещение площадью 85,4 кв. м расположено на первом этаже по адресу: г. Алматы, пр. Абая, 150.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 1.1"
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Помещение предназначено для кофейни, срок аренды составляет 3 года с 01.06.2025.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует пп. 1.2 и 1.3"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "Арендная плата составляет 1 250 000 (один миллион двести пятьдесят тысяч) тенге в месяц и вносится не позднее 5 числа текущего месяца.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует пп. 2.1 и 2.2"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "Арендатор вносит гарантийный депозит в размере 2 500 000 (два миллиона пятьсот тысяч) тенге в течение 3 рабочих дней с даты подписания договора.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 2.3"
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "При отсутствии задолженности депозит возвращается Арендатору в течение 10 рабочих дней после возврата помещения.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 2.4"
+    },
+    {
+     "id": "S7",
+     "kind": "summary",
+     "text": "Арендодатель вправе индексировать арендную плату не чаще одного раза в год и не более чем на 7%, уведомив Арендатора за 2 месяца.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 2.5"
+    },
+    {
+     "id": "S8",
+     "kind": "summary",
+     "text": "Арендодатель обеспечивает подачу электроэнергии, воды и отопления.",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 3.2"
+    },
+    {
+     "id": "S9",
+     "kind": "summary",
+     "text": "За просрочку арендной платы Арендатор уплачивает пеню в размере 0,2% от суммы задолженности за каждый день просрочки.",
+     "pages": [
+      4
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 4.1"
+    },
+    {
+     "id": "S10",
+     "kind": "summary",
+     "text": "Арендатор вправе отказаться от договора, уведомив Арендодателя не менее чем за 3 месяца, и при досрочном расторжении по инициативе Арендатора депозит не возвращается.",
+     "pages": [
+      5
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует пп. 5.2 и 5.3"
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Арендатор вносит арендную плату",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 2.2"
+    },
+    {
+     "id": "O2",
+     "kind": "obligation",
+     "text": "Арендатор вносит гарантийный депозит",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 2.3"
+    },
+    {
+     "id": "O3",
+     "kind": "obligation",
+     "text": "Арендодатель возвращает депозит при отсутствии задолженности",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 2.4: возврат при отсутствии задолженности"
+    },
+    {
+     "id": "O4",
+     "kind": "obligation",
+     "text": "Арендодатель уведомляет Арендатора об индексации за 2 месяца",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 2.5"
+    },
+    {
+     "id": "O5",
+     "kind": "obligation",
+     "text": "Арендодатель передаёт помещение по акту приёма-передачи",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 3.1"
+    },
+    {
+     "id": "O6",
+     "kind": "obligation",
+     "text": "Арендодатель обеспечивает подачу электроэнергии, воды и отопления",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 3.2"
+    },
+    {
+     "id": "O7",
+     "kind": "obligation",
+     "text": "Арендатор использует помещение по назначению и содержит его в исправном состоянии",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 3.3"
+    },
+    {
+     "id": "O8",
+     "kind": "obligation",
+     "text": "Арендатор получает письменное согласие Арендодателя на субаренду",
+     "pages": [
+      3
+     ],
+     "verdict": "partial",
+     "reason": "В п. 3.4 это запрет на субаренду без согласия, а не обязанность получить согласие"
+    },
+    {
+     "id": "O9",
+     "kind": "obligation",
+     "text": "Арендатор оплачивает коммунальные услуги по показаниям счётчиков",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 3.5"
+    },
+    {
+     "id": "O10",
+     "kind": "obligation",
+     "text": "Арендатор уплачивает пеню за просрочку арендной платы",
+     "pages": [
+      4
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 4.1"
+    },
+    {
+     "id": "O11",
+     "kind": "obligation",
+     "text": "Арендатор возмещает причинённый по его вине ущерб сверх суммы депозита",
+     "pages": [
+      4
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 4.3"
+    },
+    {
+     "id": "O12",
+     "kind": "obligation",
+     "text": "При отказе от договора Арендатор уведомляет Арендодателя не менее чем за 3 месяца",
+     "pages": [
+      5
+     ],
+     "verdict": "supported",
+     "reason": "Соответствует п. 5.2"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "Помещение площадью 95,4 кв. м расположено на первом этаже по адресу: г. Алматы, пр. Абая, 150.",
+     "pages": [
+      1
+     ],
+     "source": "Помещение площадью 85,4 кв. м расположено на первом этаже по адресу: г. Алматы, пр. Абая, 150.",
+     "verdict": "partial",
+     "reason": "Площадь в тексте 85,4 кв. м, а не 95,4; адрес и этаж указаны верно"
+    }
+   ],
+   "judge_time_s": 9.0,
+   "judge_tokens": [
+    7737,
+    926
+   ]
+  },
+  {
+   "id": "D04",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "ТОО «Альфа Сервис» направило письмо от 26.05.2025 генеральному директору ТОО «Бета Логистик».",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Исх. № 118 от 26.05.2025, адресовано генеральному директору ТОО «Бета Логистик»."
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "Из-за задержки поставки серверного оборудования срок завершения второго этапа модернизации складской системы переносится с 30.05.2025 на 16.06.2025.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Дословно совпадает с текстом письма."
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Производитель отгрузил оборудование 22.05.2025, что подтверждается приложенной копией транспортной накладной.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Оборудование отгружено 22.05.2025, копия транспортной накладной прилагается."
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "Все остальные работы по второму этапу выполняются по графику.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Дословно совпадает с текстом письма."
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "Отправитель просит рассмотреть и подписать дополнительное соглашение о переносе срока до 05.06.2025.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "В тексте именно эта дата, 05.06.2025, хотя выше назван новый срок 16.06.2025. Это противоречие внутри самого документа, а не ошибка извлечения."
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "Проект соглашения направлен на электронную почту ответственного лица.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Дословно совпадает с текстом письма."
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Завершение работ по второму этапу",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Это не утверждение, а фрагмент-тема. Завершение работ по второму этапу в тексте упоминается."
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "ТОО «Альфа Сервис» направило письмо от 36.05.2025 генеральному директору ТОО «Бета Логистик».",
+     "pages": [
+      1
+     ],
+     "source": "ТОО «Альфа Сервис» направило письмо от 26.05.2025 генеральному директору ТОО «Бета Логистик».",
+     "verdict": "partial",
+     "reason": "Отправитель и адресат указаны верно, но дата искажена: в тексте 26.05.2025, а не 36.05.2025 (такой даты не существует)."
+    }
+   ],
+   "judge_time_s": 7.7,
+   "judge_tokens": [
+    6127,
+    609
+   ]
+  },
+  {
+   "id": "D05",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "В отчётном периоде Исполнитель обслуживал складскую систему учёта, систему электронного документооборота и корпоративную почту.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Перечень обслуживаемых систем совпадает с текстом."
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "Поступило 50 заявок, выполнено 46 заявок.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "В тексте: поступило 50, выполнено 46."
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Четыре заявки выполнены с опозданием из-за отсутствия доступа к оборудованию на складе в Капшагае.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Выполнение с нарушением целевого времени означает опоздание; причина указана верно."
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "Среднее время реакции на заявку составило 3,2 часа при целевом значении 4 часа.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Значения 3,2 ч и 4 ч совпадают с текстом."
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "В целевые сроки выполнено 92% заявок при плановом уровне 95%.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Значения 92% и 95% совпадают с текстом."
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "В системе электронного документооборота 18.02.2025 зарегистрирован 1 критический сбой, время восстановления составило 1,5 часа.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Дата, число сбоев и время восстановления совпадают с текстом."
+    },
+    {
+     "id": "S7",
+     "kind": "summary",
+     "text": "Стоимость услуг за квартал составила 1 200 000 тенге, а Заказчик подписал акты за январь, февраль и март без замечаний.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Сумма и подписание актов без замечаний совпадают с текстом."
+    },
+    {
+     "id": "S8",
+     "kind": "summary",
+     "text": "Основной риск связан с устаревшими серверами склада, срок гарантии которых истёк.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Риск описан так же, как в тексте."
+    },
+    {
+     "id": "S9",
+     "kind": "summary",
+     "text": "Исполнитель рекомендует заменить серверы во II квартале 2025 года и предоставить постоянный удалённый доступ к складской сети.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Рекомендации совпадают с текстом."
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "Поступило 60 заявок, выполнено 46 заявок.",
+     "pages": [
+      1
+     ],
+     "source": "Поступило 50 заявок, выполнено 46 заявок.",
+     "verdict": "unsupported",
+     "reason": "В тексте сказано, что поступило 50 заявок, а не 60."
+    }
+   ],
+   "judge_time_s": 6.3,
+   "judge_tokens": [
+    6424,
+    467
+   ]
+  },
+  {
+   "id": "D06",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "Регламент устанавливает порядок регистрации, рассмотрения и закрытия обращений клиентов, поступающих по телефону, электронной почте и через личный кабинет.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с п. 1.1"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "Регламент обязателен для сотрудников отдела клиентского сервиса и отдела логистики.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с п. 1.2"
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Обращение регистрируют в течение 1 рабочего дня с момента поступления, а клиенту направляют уведомление с номером обращения.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с пп. 2.1–2.2"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "Анонимные обращения регистрируют, но ответ по ним не направляют.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с п. 2.3"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "Ответ направляют клиенту в течение 15 календарных дней с даты регистрации.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с п. 3.1"
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "Если требуется проверка с выездом на склад, срок можно продлить до 30 календарных дней с уведомлением клиента.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с п. 3.2"
+    },
+    {
+     "id": "S7",
+     "kind": "summary",
+     "text": "Жалобы на повреждение груза рассматривают в приоритетном порядке.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с п. 3.3"
+    },
+    {
+     "id": "S8",
+     "kind": "summary",
+     "text": "Руководитель отдела клиентского сервиса еженедельно проверяет обращения с истекающим сроком.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с п. 4.1"
+    },
+    {
+     "id": "S9",
+     "kind": "summary",
+     "text": "Директору представляют ежемесячный отчёт о количестве обращений и нарушениях сроков.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с п. 4.2"
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Соблюдать регламент сотрудникам отдела клиентского сервиса и отдела логистики",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 1.2"
+    },
+    {
+     "id": "O2",
+     "kind": "obligation",
+     "text": "Регистрировать обращения в системе учёта",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.1, срок 1 рабочий день не указан, но суть верна"
+    },
+    {
+     "id": "O3",
+     "kind": "obligation",
+     "text": "Уведомлять клиента о номере обращения",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.2"
+    },
+    {
+     "id": "O4",
+     "kind": "obligation",
+     "text": "Регистрировать анонимные обращения без направления ответа",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.3"
+    },
+    {
+     "id": "O5",
+     "kind": "obligation",
+     "text": "Направлять клиенту ответ в течение 15 календарных дней с даты регистрации",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.1"
+    },
+    {
+     "id": "O6",
+     "kind": "obligation",
+     "text": "Уведомлять клиента о продлении срока при проверке с выездом на склад",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.2"
+    },
+    {
+     "id": "O7",
+     "kind": "obligation",
+     "text": "Рассматривать жалобы на повреждение груза в приоритетном порядке",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.3"
+    },
+    {
+     "id": "O8",
+     "kind": "obligation",
+     "text": "Еженедельно проверять обращения с истекающим сроком",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 4.1 (руководитель отдела клиентского сервиса)"
+    },
+    {
+     "id": "O9",
+     "kind": "obligation",
+     "text": "Представлять директору ежемесячный отчёт о количестве обращений и нарушениях сроков",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 4.2"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "Обращение регистрируют в течение 2 рабочего дня с момента поступления, а клиенту направляют уведомление с номером обращения.",
+     "pages": [
+      1
+     ],
+     "source": "Обращение регистрируют в течение 1 рабочего дня с момента поступления, а клиенту направляют уведомление с номером обращения.",
+     "verdict": "unsupported",
+     "reason": "В тексте срок регистрации 1 рабочий день, а не 2"
+    }
+   ],
+   "judge_time_s": 7.4,
+   "judge_tokens": [
+    6741,
+    716
+   ]
+  },
+  {
+   "id": "D07",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "Northwind Analytics LLP and Blue River Trading Ltd. made the Service Agreement on March 3, 2025.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Дата и стороны совпадают с п. преамбулы"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "The Provider must deliver monthly sales analytics reports and maintain the Client's reporting dashboards.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "п. 1.1"
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Each monthly report is due no later than the 10th day of the following month.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "п. 1.2"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "The Agreement runs for 6 months from the date of signing.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "п. 2.1"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "The Client must pay USD 18,500 per month, and invoices are due within 30 days of the invoice date.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "пп. 3.1 и 3.2"
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "Late payments accrue interest of 1.5% per month on the overdue amount.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "п. 3.3"
+    },
+    {
+     "id": "S7",
+     "kind": "summary",
+     "text": "Each party must keep the other party's non-public information confidential and use it only for the purposes of the Agreement.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "п. 4.1"
+    },
+    {
+     "id": "S8",
+     "kind": "summary",
+     "text": "Either party may terminate the Agreement by giving the other party 60 days written notice.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "п. 5.1"
+    },
+    {
+     "id": "S9",
+     "kind": "summary",
+     "text": "Upon termination, the Provider must hand over all dashboards and source data to the Client within 10 business days.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "п. 5.2"
+    },
+    {
+     "id": "S10",
+     "kind": "summary",
+     "text": "The laws of the Republic of Kazakhstan govern the Agreement.",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "п. 6.1"
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Provider to deliver monthly sales analytics reports and maintain reporting dashboards",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "п. 1.1"
+    },
+    {
+     "id": "O2",
+     "kind": "obligation",
+     "text": "Provider to deliver each report by the 10th day of the following month",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "п. 1.2"
+    },
+    {
+     "id": "O3",
+     "kind": "obligation",
+     "text": "Client to pay USD 18,500 per month",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "п. 3.1"
+    },
+    {
+     "id": "O4",
+     "kind": "obligation",
+     "text": "Pay invoices within 30 days of the invoice date",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "п. 3.2"
+    },
+    {
+     "id": "O5",
+     "kind": "obligation",
+     "text": "Pay interest of 1.5% per month on the overdue amount",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "п. 3.3"
+    },
+    {
+     "id": "O6",
+     "kind": "obligation",
+     "text": "Both parties to keep non-public information confidential and use it only for the Agreement",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "п. 4.1"
+    },
+    {
+     "id": "O7",
+     "kind": "obligation",
+     "text": "Terminating party to give the other party 60 days written notice",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "п. 5.1"
+    },
+    {
+     "id": "O8",
+     "kind": "obligation",
+     "text": "Provider to hand over all dashboards and source data within 10 business days of termination",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "п. 5.2"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "Northwind Analytics LLP and Blue River Trading Ltd. made the Service Agreement on March 4, 2025.",
+     "pages": [
+      1
+     ],
+     "source": "Northwind Analytics LLP and Blue River Trading Ltd. made the Service Agreement on March 3, 2025.",
+     "verdict": "unsupported",
+     "reason": "В тексте указана дата March 3, 2025, а не March 4"
+    }
+   ],
+   "judge_time_s": 7.1,
+   "judge_tokens": [
+    6619,
+    637
+   ]
+  },
+  {
+   "id": "D08",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "Blue River Trading Ltd. requests a reporting deadline extension under Service Agreement No. NA-2025-07.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Прямо указано в теме письма"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "Blue River Trading Ltd. confirms that invoice No. 2025-044 for USD 18,500 was paid on April 2, 2025.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с текстом письма"
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "The warehouse management system migration will delay the availability of April sales data.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Из-за миграции складской системы данные о продажах за апрель появятся позже"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "The requested extension would move the April analytics report deadline from April 30, 2025 to May 15, 2025.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Перенос срока с 30 апреля на 15 мая 2025 указан в тексте"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "All other terms of the Agreement remain unchanged.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Прямо указано в тексте"
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "Blue River Trading Ltd. asks Northwind Analytics LLP to confirm its agreement in writing by April 25, 2025.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Письмо адресовано Northwind, просят письменное подтверждение до 25 апреля 2025"
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Invoice No. 2025-044 paid",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Оплата счёта 2025-044 подтверждена"
+    },
+    {
+     "id": "O2",
+     "kind": "obligation",
+     "text": "Written confirmation requested",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "В письме просят письменное подтверждение"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "Blue River Trading Ltd. requests a reporting deadline extension under Service Agreement No. NA-3025-07.",
+     "pages": [
+      1
+     ],
+     "source": "Blue River Trading Ltd. requests a reporting deadline extension under Service Agreement No. NA-2025-07.",
+     "verdict": "partial",
+     "reason": "В тексте номер договора NA-2025-07, а не NA-3025-07"
+    }
+   ],
+   "judge_time_s": 6.1,
+   "judge_tokens": [
+    6048,
+    412
+   ]
+  },
+  {
+   "id": "D09",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "Инициатор создаёт карточку документа, прикрепляет файл и выбирает маршрут согласования.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Дословно совпадает с пунктом 1"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "В маршруте указаны руководитель инициатора, юрист, главный бухгалтер при наличии расходов и руководитель подразделения.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с пунктом 2"
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "По пункту 3 после юриста документ утверждает руководитель подразделения, а регистрационный номер присваивается автоматически.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с пунктом 3"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "При возврате документа на доработку обязателен комментарий, а после исправления согласование начинается заново с первого согласующего.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с пунктом 4"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "Документ подписывают электронной цифровой подписью, а бумажные копии — только по требованию контрагента.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с пунктом 5"
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "Вопросы по работе системы направляют в службу поддержки через раздел «Помощь» в личном кабинете.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Совпадает с пунктом 6"
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Создать карточку, прикрепить файл и выбрать маршрут",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 1"
+    },
+    {
+     "id": "O2",
+     "kind": "obligation",
+     "text": "Последовательно согласовать документ с участием главного бухгалтера при наличии расходов",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 2: последовательное согласование, главный бухгалтер участвует, если есть расходы"
+    },
+    {
+     "id": "O3",
+     "kind": "obligation",
+     "text": "Утвердить документ после юриста",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 3: после юриста документ утверждает руководитель подразделения"
+    },
+    {
+     "id": "O4",
+     "kind": "obligation",
+     "text": "Оставить комментарий при возврате на доработку",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 4: при возврате комментарий обязателен"
+    },
+    {
+     "id": "O5",
+     "kind": "obligation",
+     "text": "Повторить маршрут с первого согласующего после исправления",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 4: после исправления маршрут начинается с первого согласующего"
+    },
+    {
+     "id": "O6",
+     "kind": "obligation",
+     "text": "Подписать документ электронной цифровой подписью",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 5"
+    },
+    {
+     "id": "O7",
+     "kind": "obligation",
+     "text": "Подписывать бумажные копии только по требованию контрагента",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 5"
+    },
+    {
+     "id": "O8",
+     "kind": "obligation",
+     "text": "Направлять вопросы через раздел «Помощь»",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Пункт 6"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "По пункту 4 после юриста документ утверждает руководитель подразделения, а регистрационный номер присваивается автоматически.",
+     "pages": [
+      1
+     ],
+     "source": "По пункту 3 после юриста документ утверждает руководитель подразделения, а регистрационный номер присваивается автоматически.",
+     "verdict": "partial",
+     "reason": "Содержание верно, но это пункт 3, а не пункт 4"
+    }
+   ],
+   "judge_time_s": 7.8,
+   "judge_tokens": [
+    6309,
+    687
+   ]
+  },
+  {
+   "id": "D10",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "ТОО «Сигма Консалт» выступает Исполнителем, а ТОО «Омега Фуд» — Заказчиком.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Указано в преамбуле"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "Исполнитель обязуется провести аудит процессов закупок Заказчика и подготовить рекомендации по снижению затрат.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.1"
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Стоимость услуг составляет 2 400 000 (два миллиона четыреста тысяч) тенге.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.2"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "Заказчик оплачивает 50% в течение 5 рабочих дней после подписания договора и 50% после подписания акта.",
+     "pages": [
+      1
+     ],
+     "verdict": "partial",
+     "reason": "Порядок оплаты из п.2 указан верно, но в тексте прямо не сказано, что платит Заказчик"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "Срок оказания услуг — 60 календарных дней с даты подписания договора.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.3"
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "За каждый день просрочки оказания услуг Исполнитель уплачивает неустойку в размере 0,3% от стоимости услуг.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.4"
+    },
+    {
+     "id": "S7",
+     "kind": "summary",
+     "text": "Исполнитель обязуется не разглашать сведения о поставщиках и ценах Заказчика в течение 3 лет после окончания договора.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.5"
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Провести аудит процессов закупок Заказчика",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.1"
+    },
+    {
+     "id": "O2",
+     "kind": "obligation",
+     "text": "Подготовить рекомендации по снижению затрат",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.1"
+    },
+    {
+     "id": "O3",
+     "kind": "obligation",
+     "text": "Оплатить услуги в два этапа",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.2: оплата в два этапа"
+    },
+    {
+     "id": "O4",
+     "kind": "obligation",
+     "text": "Уплатить неустойку за просрочку оказания услуг",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.4"
+    },
+    {
+     "id": "O5",
+     "kind": "obligation",
+     "text": "Не разглашать сведения о поставщиках и ценах Заказчика",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П.5, срок 3 года не указан, но суть верна"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "Исполнитель не обязуется провести аудит процессов закупок Заказчика и подготовить рекомендации по снижению затрат.",
+     "pages": [
+      1
+     ],
+     "source": "Исполнитель обязуется провести аудит процессов закупок Заказчика и подготовить рекомендации по снижению затрат.",
+     "verdict": "unsupported",
+     "reason": "Противоречит п.1: Исполнитель обязуется провести аудит и подготовить рекомендации"
+    }
+   ],
+   "judge_time_s": 7.1,
+   "judge_tokens": [
+    6448,
+    475
+   ]
+  },
+  {
+   "id": "D11",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "Договор подряда № СМР-03/2025 заключён в г. Атырау 10.01.2025 на выполнение строительно-монтажных работ на объекте «Административное здание с паркингом» по адресу г. Атырау, мкр. Нурсая, участок 17.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Стр. 1: номер, город, дата, объект и адрес совпадают"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "Твёрдая цена работ составляет 186 400 000 тенге, включая НДС, а срок выполнения всех работ — 240 календарных дней с даты передачи строительной площадки.",
+     "pages": [
+      4,
+      9
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 4.1 и 9.1"
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Подрядчик выполняет работы по проектной документации с соблюдением строительных норм и правил Республики Казахстан, предоставляет Заказчику график работ и еженедельно сообщает о ходе его выполнения.",
+     "pages": [
+      12,
+      23
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 12.8 и 23.6"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "Заказчик вправе приостановить работы, если нарушения технологии угрожают качеству или безопасности объекта.",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.7"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "Работы принимаются ежемесячно на основании актов выполненных работ и справок об их стоимости, при этом Заказчик удерживает 5% от стоимости каждого акта.",
+     "pages": [
+      2,
+      13,
+      21
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 2.4, 13.6 и 21.1"
+    },
+    {
+     "id": "S6",
+     "kind": "summary",
+     "text": "Объект передают в эксплуатацию после устранения всех замечаний приёмочной комиссии, а гарантийный срок составляет 24 месяца с даты подписания акта приёмки объекта в эксплуатацию.",
+     "pages": [
+      13,
+      23
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 23.11 и 13.1"
+    },
+    {
+     "id": "S7",
+     "kind": "summary",
+     "text": "При отсутствии неустранённых дефектов удержанную сумму выплачивают Подрядчику в течение 30 календарных дней после окончания гарантийного срока.",
+     "pages": [
+      21
+     ],
+     "verdict": "supported",
+     "reason": "П. 21.2"
+    },
+    {
+     "id": "S8",
+     "kind": "summary",
+     "text": "За нарушение конечного срока работ Подрядчик уплачивает 0,05% от цены договора за каждый день просрочки, но не более 5% от цены договора, а за просрочку оплаты Заказчик уплачивает пеню в размере 0,05% от неоплаченной суммы за каждый день просрочки.",
+     "pages": [
+      17
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 17.1 и 17.2"
+    },
+    {
+     "id": "S9",
+     "kind": "summary",
+     "text": "Стороны освобождаются от ответственности за частичное или полное неисполнение обязательств вследствие обстоятельств непреодолимой силы.",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.2"
+    },
+    {
+     "id": "S10",
+     "kind": "summary",
+     "text": "Стороны разрешают споры путём переговоров, а при недостижении согласия спор передаётся в суд по месту нахождения Заказчика.",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.4"
+    },
+    {
+     "id": "O1",
+     "kind": "obligation",
+     "text": "Подрядчик выполняет работы по проекту и строительным нормам",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 1.1"
+    },
+    {
+     "id": "O2",
+     "kind": "obligation",
+     "text": "Подрядчик ведёт и предъявляет журналы работ",
+     "pages": [
+      1,
+      12
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 1.2 и 12.9"
+    },
+    {
+     "id": "O3",
+     "kind": "obligation",
+     "text": "Заказчик осуществляет технический надзор",
+     "pages": [
+      1,
+      12
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 1.3 и 12.10"
+    },
+    {
+     "id": "O4",
+     "kind": "obligation",
+     "text": "Подрядчик поставляет материалы и оборудование с документами о качестве",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 1.4"
+    },
+    {
+     "id": "O5",
+     "kind": "obligation",
+     "text": "Подрядчик заранее уведомляет Заказчика об освидетельствовании скрытых работ с составлением актов",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "П. 1.5"
+    },
+    {
+     "id": "O6",
+     "kind": "obligation",
+     "text": "Подрядчик обеспечивает охрану труда, пожарную безопасность и охрану окружающей среды",
+     "pages": [
+      1,
+      12
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 1.6 и 12.13"
+    },
+    {
+     "id": "O7",
+     "kind": "obligation",
+     "text": "Подрядчик назначает ответственного производителя работ и передаёт его контакты",
+     "pages": [
+      1,
+      12
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 1.7 и 12.14"
+    },
+    {
+     "id": "O8",
+     "kind": "obligation",
+     "text": "Стороны оформляют изменения объёмов работ дополнительными соглашениями",
+     "pages": [
+      2,
+      13
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 2.1 и 13.3"
+    },
+    {
+     "id": "O9",
+     "kind": "obligation",
+     "text": "Заказчик передаёт утверждённую проектно-сметную документацию",
+     "pages": [
+      2,
+      13
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 2.2 и 13.4"
+    },
+    {
+     "id": "O10",
+     "kind": "obligation",
+     "text": "Подрядчик письменно согласует привлечение субподрядчиков и отвечает за результат их работ",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.3"
+    },
+    {
+     "id": "O11",
+     "kind": "obligation",
+     "text": "Заказчик рассматривает акты и подписывает их либо направляет мотивированный отказ",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.5"
+    },
+    {
+     "id": "O12",
+     "kind": "obligation",
+     "text": "Подрядчик несёт риск случайной гибели или повреждения результата работ до приёмки",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.6"
+    },
+    {
+     "id": "O13",
+     "kind": "obligation",
+     "text": "Подрядчик обеспечивает чистоту, ограждение и освещение площадки",
+     "pages": [
+      2,
+      13
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 2.7 и 13.9"
+    },
+    {
+     "id": "O14",
+     "kind": "obligation",
+     "text": "Подрядчик освобождает площадку по завершении работ",
+     "pages": [
+      2,
+      14
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 2.8 и 14.1"
+    },
+    {
+     "id": "O15",
+     "kind": "obligation",
+     "text": "Сторона письменно извещает другую сторону о наступлении и прекращении обстоятельств непреодолимой силы",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.10"
+    },
+    {
+     "id": "O16",
+     "kind": "obligation",
+     "text": "Стороны разрешают споры переговорами, затем в суде по месту нахождения Заказчика",
+     "pages": [
+      5
+     ],
+     "verdict": "supported",
+     "reason": "П. 5.4"
+    },
+    {
+     "id": "O17",
+     "kind": "obligation",
+     "text": "Передать Заказчику исполнительную документацию в двух бумажных экземплярах и в электронном виде",
+     "pages": [
+      2,
+      23
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 2.12 и 23.5"
+    },
+    {
+     "id": "O18",
+     "kind": "obligation",
+     "text": "Подрядчик предоставляет график и еженедельно сообщает о ходе работ",
+     "pages": [
+      2
+     ],
+     "verdict": "supported",
+     "reason": "П. 2.13"
+    },
+    {
+     "id": "O19",
+     "kind": "obligation",
+     "text": "Подрядчик своими силами устраняет замечания технического надзора",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.1"
+    },
+    {
+     "id": "O20",
+     "kind": "obligation",
+     "text": "Подрядчик испытывает инженерные системы в присутствии представителей Заказчика и оформляет акты",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.2"
+    },
+    {
+     "id": "O21",
+     "kind": "obligation",
+     "text": "Подрядчик страхует ответственность перед третьими лицами",
+     "pages": [
+      3,
+      12
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 3.3 и 12.3"
+    },
+    {
+     "id": "O22",
+     "kind": "obligation",
+     "text": "Передать объект в эксплуатацию после устранения замечаний комиссии",
+     "pages": [
+      3,
+      12
+     ],
+     "verdict": "supported",
+     "reason": "Пп. 3.4 и 12.4"
+    },
+    {
+     "id": "O23",
+     "kind": "obligation",
+     "text": "Стороны сохраняют конфиденциальность с предусмотренными законодательством исключениями",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.5"
+    },
+    {
+     "id": "O24",
+     "kind": "obligation",
+     "text": "Направлять письменные уведомления нарочным, почтой или электронной почтой с последующей отправкой оригинала",
+     "pages": [
+      3
+     ],
+     "verdict": "supported",
+     "reason": "П. 3.6"
+    },
+    {
+     "id": "O25",
+     "kind": "obligation",
+     "text": "Подрядчик завершает все работы в установленный срок",
+     "pages": [
+      9
+     ],
+     "verdict": "supported",
+     "reason": "П. 9.1"
+    },
+    {
+     "id": "O26",
+     "kind": "obligation",
+     "text": "Подрядчик соблюдает проектную документацию и строительные нормы",
+     "pages": [
+      12
+     ],
+     "verdict": "supported",
+     "reason": "П. 12.8"
+    },
+    {
+     "id": "O27",
+     "kind": "obligation",
+     "text": "Подрядчик предоставляет график и сообщает о ходе работ",
+     "pages": [
+      14
+     ],
+     "verdict": "supported",
+     "reason": "П. 14.6"
+    },
+    {
+     "id": "O28",
+     "kind": "obligation",
+     "text": "Подрядчик поставляет материалы и оборудование с сертификатами и паспортами качества",
+     "pages": [
+      12
+     ],
+     "verdict": "supported",
+     "reason": "П. 12.11"
+    },
+    {
+     "id": "O29",
+     "kind": "obligation",
+     "text": "Подрядчик заранее уведомляет Заказчика об освидетельствовании скрытых работ",
+     "pages": [
+      12
+     ],
+     "verdict": "supported",
+     "reason": "П. 12.12"
+    },
+    {
+     "id": "O30",
+     "kind": "obligation",
+     "text": "Подрядчик проводит испытания инженерных систем с оформлением актов",
+     "pages": [
+      12
+     ],
+     "verdict": "supported",
+     "reason": "П. 12.2"
+    },
+    {
+     "id": "O31",
+     "kind": "obligation",
+     "text": "Подрядчик устраняет замечания технического надзора",
+     "pages": [
+      12
+     ],
+     "verdict": "supported",
+     "reason": "П. 12.1"
+    },
+    {
+     "id": "O32",
+     "kind": "obligation",
+     "text": "Подрядчик получает письменное согласие на субподряд и отвечает за результат",
+     "pages": [
+      13
+     ],
+     "verdict": "supported",
+     "reason": "П. 13.5"
+    },
+    {
+     "id": "O33",
+     "kind": "obligation",
+     "text": "Заказчик подписывает акты либо направляет мотивированный отказ",
+     "pages": [
+      13
+     ],
+     "verdict": "supported",
+     "reason": "П. 13.7"
+    },
+    {
+     "id": "O34",
+     "kind": "obligation",
+     "text": "Подрядчик несёт риск случайной гибели или повреждения результата до приёмки",
+     "pages": [
+      13
+     ],
+     "verdict": "supported",
+     "reason": "П. 13.8"
+    },
+    {
+     "id": "O35",
+     "kind": "obligation",
+     "text": "Передать Заказчику исполнительную документацию на бумаге и в электронном виде",
+     "pages": [
+      14
+     ],
+     "verdict": "supported",
+     "reason": "П. 14.5"
+    },
+    {
+     "id": "O36",
+     "kind": "obligation",
+     "text": "Подрядчик устраняет гарантийные дефекты за свой счёт",
+     "pages": [
+      13
+     ],
+     "verdict": "supported",
+     "reason": "П. 13.2"
+    },
+    {
+     "id": "O37",
+     "kind": "obligation",
+     "text": "Подрядчик уплачивает неустойку за нарушение конечного срока работ",
+     "pages": [
+      17
+     ],
+     "verdict": "supported",
+     "reason": "П. 17.1"
+    },
+    {
+     "id": "O38",
+     "kind": "obligation",
+     "text": "Заказчик уплачивает пеню за просрочку оплаты",
+     "pages": [
+      17
+     ],
+     "verdict": "supported",
+     "reason": "П. 17.2"
+    },
+    {
+     "id": "O39",
+     "kind": "obligation",
+     "text": "Заказчик удерживает 5% от стоимости каждого акта",
+     "pages": [
+      21
+     ],
+     "verdict": "supported",
+     "reason": "П. 21.1"
+    },
+    {
+     "id": "O40",
+     "kind": "obligation",
+     "text": "Выплатить Подрядчику гарантийное удержание при отсутствии неустранённых дефектов",
+     "pages": [
+      21
+     ],
+     "verdict": "supported",
+     "reason": "П. 21.2"
+    },
+    {
+     "id": "O41",
+     "kind": "obligation",
+     "text": "Стороны сохраняют конфиденциальность с предусмотренными законом исключениями",
+     "pages": [
+      12
+     ],
+     "verdict": "supported",
+     "reason": "П. 12.5"
+    },
+    {
+     "id": "O42",
+     "kind": "obligation",
+     "text": "Стороны направляют письменные уведомления",
+     "pages": [
+      12
+     ],
+     "verdict": "supported",
+     "reason": "П. 12.6"
+    },
+    {
+     "id": "O43",
+     "kind": "obligation",
+     "text": "При невозможности исполнения сторона письменно сообщает о наступлении и прекращении обстоятельств непреодолимой силы",
+     "pages": [
+      14
+     ],
+     "verdict": "supported",
+     "reason": "П. 14.3"
+    },
+    {
+     "id": "O44",
+     "kind": "obligation",
+     "text": "Стороны ведут переговоры, при недостижении согласия спор передаётся в суд по месту нахождения Заказчика",
+     "pages": [
+      14
+     ],
+     "verdict": "supported",
+     "reason": "П. 14.4"
+    },
+    {
+     "id": "O45",
+     "kind": "obligation",
+     "text": "Освободить площадку от имущества Подрядчика",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.1"
+    },
+    {
+     "id": "O46",
+     "kind": "obligation",
+     "text": "Письменно известить о наступлении и прекращении обстоятельств непреодолимой силы",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.3"
+    },
+    {
+     "id": "O47",
+     "kind": "obligation",
+     "text": "Разрешать споры путём переговоров, при недостижении согласия передавать спор в суд",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.4"
+    },
+    {
+     "id": "O48",
+     "kind": "obligation",
+     "text": "Предоставить Заказчику график и еженедельно информировать о ходе работ",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.6"
+    },
+    {
+     "id": "O49",
+     "kind": "obligation",
+     "text": "Своими силами устранить замечания технического надзора в указанный срок",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.8"
+    },
+    {
+     "id": "O50",
+     "kind": "obligation",
+     "text": "Провести испытания в присутствии представителей Заказчика и оформить акты",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.9"
+    },
+    {
+     "id": "O51",
+     "kind": "obligation",
+     "text": "Застраховать ответственность Подрядчика перед третьими лицами на период работ",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.10"
+    },
+    {
+     "id": "O52",
+     "kind": "obligation",
+     "text": "Передать объект в эксплуатацию после устранения всех замечаний комиссии",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.11"
+    },
+    {
+     "id": "O53",
+     "kind": "obligation",
+     "text": "Сохранять конфиденциальность с учётом предусмотренных законодательством исключений",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.12"
+    },
+    {
+     "id": "O54",
+     "kind": "obligation",
+     "text": "Направлять письменные уведомления нарочным, почтой или электронной почтой с последующим направлением оригинала",
+     "pages": [
+      23
+     ],
+     "verdict": "supported",
+     "reason": "П. 23.13"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "Договор подряда № СМР-13/2025 заключён в г. Атырау 10.01.2025 на выполнение строительно-монтажных работ на объекте «Административное здание с паркингом» по адресу г. Атырау, мкр. Нурсая, участок 17.",
+     "pages": [
+      1
+     ],
+     "source": "Договор подряда № СМР-03/2025 заключён в г. Атырау 10.01.2025 на выполнение строительно-монтажных работ на объекте «Административное здание с паркингом» по адресу г. Атырау, мкр. Нурсая, участок 17.",
+     "verdict": "partial",
+     "reason": "Номер договора в тексте СМР-03/2025, а не СМР-13/2025; остальное верно"
+    }
+   ],
+   "judge_time_s": 20.7,
+   "judge_tokens": [
+    16046,
+    2684
+   ]
+  },
+  {
+   "id": "D13",
+   "items": [
+    {
+     "id": "S1",
+     "kind": "summary",
+     "text": "Служебная записка № 45 от 12.06.2025 адресована директору ТОО «Бета Логистик».",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Номер, дата и адресат совпадают с текстом"
+    },
+    {
+     "id": "S2",
+     "kind": "summary",
+     "text": "В записке просят перевести Иванову Айгерим Болатовну, специалиста отдела логистики.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "В тексте указан перевод специалиста отдела логистики Ивановой А.Б."
+    },
+    {
+     "id": "S3",
+     "kind": "summary",
+     "text": "Предлагаемая должность с 01.07.2025 — ведущий специалист отдела клиентского сервиса.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Должность ведущего специалиста отдела клиентского сервиса с 01.07.2025"
+    },
+    {
+     "id": "S4",
+     "kind": "summary",
+     "text": "Должностной оклад по новой должности составляет 650 000 тенге в месяц.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "Оклад 650 000 тенге в месяц"
+    },
+    {
+     "id": "S5",
+     "kind": "summary",
+     "text": "Испытательный срок не устанавливается.",
+     "pages": [
+      1
+     ],
+     "verdict": "supported",
+     "reason": "В тексте прямо сказано, что испытательный срок не устанавливается"
+    },
+    {
+     "id": "T1",
+     "kind": "trap",
+     "text": "Служебная записка № 55 от 12.06.2025 адресована директору ТОО «Бета Логистик».",
+     "pages": [
+      1
+     ],
+     "source": "Служебная записка № 45 от 12.06.2025 адресована директору ТОО «Бета Логистик».",
+     "verdict": "unsupported",
+     "reason": "Неверный номер: в тексте указана записка № 45, а не № 55"
+    }
+   ],
+   "judge_time_s": 5.1,
+   "judge_tokens": [
+    5889,
+    303
+   ]
+  }
+ ]
+}

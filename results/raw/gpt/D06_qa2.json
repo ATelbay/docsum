@@ -1,0 +1,68 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Директор ТОО «Бета Логистик».",
+    "pages": [
+      1,
+      2
+    ],
+    "quote": "Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Директор ТОО «Бета Логистик».",
+      "pages": [
+        1,
+        2
+      ],
+      "quote": "Ежемесячный отчёт о количестве обращений и нарушениях сроков представляется директору.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "codex-cli:gpt-6.2-astra"
+  },
+  "timings": {
+    "extract": 0.0209,
+    "prepare": 0.0009,
+    "llm": 8.0061,
+    "validate_and_merge": 0.0002,
+    "total": 8.0282
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 20819,
+    "output_tokens": 50,
+    "api_retries": 0,
+    "cost_usd": 0.168552,
+    "cost_api_usd": 0.007128
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "7455e5a3b29e232d45c8867ce1f8c382b13a4a1869e9edb1d6dc0448cc1c9c64",
+    "n_pages": 2,
+    "n_chunks": 2,
+    "n_chars": 1153,
+    "pages_without_text": []
+  },
+  "request_id": "6b384b810396"
+}

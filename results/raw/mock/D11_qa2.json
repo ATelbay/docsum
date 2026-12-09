@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Цена работ по договору является твёрдой и составляет 186 400 000 (сто восемьдесят шесть миллионов четыреста тысяч) тенге, включая НДС.",
+    "pages": [
+      4
+    ],
+    "quote": "Цена работ по договору является твёрдой и составляет 186 400 000 (сто восемьдесят шесть миллионов четыреста тысяч) тенге, включая НДС."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Цена работ по договору является твёрдой и составляет 186 400 000 (сто восемьдесят шесть миллионов четыреста тысяч) тенге, включая НДС.",
+      "pages": [
+        4
+      ],
+      "quote": "Цена работ по договору является твёрдой и составляет 186 400 000 (сто восемьдесят шесть миллионов четыреста тысяч) тенге, включая НДС.",
+      "quote_page": 4,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.1",
+    "config": "65bb1fecc732",
+    "model": "mock:mock-1"
+  },
+  "timings": {
+    "extract": 0.0248,
+    "prepare": 0.0301,
+    "llm": 0.0002,
+    "validate_and_merge": 0.0003,
+    "total": 0.0556
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 854,
+    "output_tokens": 77,
+    "api_retries": 0,
+    "cost_usd": 0.0
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_retrieval",
+  "doc": {
+    "sha": "edd4454ef19f0c4bf8f91329d3caa3ee3acfe232df59b5635047055aaddccff9",
+    "n_pages": 24,
+    "n_chunks": 41,
+    "n_chars": 40401,
+    "pages_without_text": []
+  },
+  "request_id": "e0edab4a3fc6"
+}

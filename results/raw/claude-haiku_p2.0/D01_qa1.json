@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Аванс составляет 30% стоимости услуг, то есть 30% от 4 800 000 тенге, и перечисляется в течение 10 рабочих дней с даты подписания договора.",
+    "pages": [
+      1
+    ],
+    "quote": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Аванс составляет 30% стоимости услуг, то есть 30% от 4 800 000 тенге, и перечисляется в течение 10 рабочих дней с даты подписания договора.",
+      "pages": [
+        1
+      ],
+      "quote": "Заказчик перечисляет аванс в размере 30% стоимости услуг в течение 10 рабочих дней с даты подписания договора.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 0.92,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.0",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "aee5fc713f73",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0235,
+    "prepare": 0.0021,
+    "llm": 3.5656,
+    "validate_and_merge": 0.001,
+    "total": 3.5926
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 7041,
+    "output_tokens": 131,
+    "api_retries": 0,
+    "cost_usd": 0.00077,
+    "cost_api_usd": 0.000257
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "4bbdfbed4384eedbb063efb7a27ba5e59c696eb24522320b78e3368926a87116",
+    "n_pages": 3,
+    "n_chunks": 3,
+    "n_chars": 3016,
+    "pages_without_text": []
+  },
+  "request_id": "7f1fc6827eb7"
+}

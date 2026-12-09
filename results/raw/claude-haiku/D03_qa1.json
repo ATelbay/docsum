@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "2 500 000 (два миллиона пятьсот тысяч) тенге",
+    "pages": [
+      2
+    ],
+    "quote": "В течение 3 рабочих дней с даты подписания договора Арендатор вносит гарантийный депозит в размере 2 500 000 (два миллиона пятьсот тысяч) тенге."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "2 500 000 (два миллиона пятьсот тысяч) тенге",
+      "pages": [
+        2
+      ],
+      "quote": "В течение 3 рабочих дней с даты подписания договора Арендатор вносит гарантийный депозит в размере 2 500 000 (два миллиона пятьсот тысяч) тенге.",
+      "quote_page": 2,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0175,
+    "prepare": 0.0015,
+    "llm": 3.524,
+    "validate_and_merge": 0.0004,
+    "total": 3.5437
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 6813,
+    "output_tokens": 113,
+    "api_retries": 0,
+    "cost_usd": 0.000738,
+    "cost_api_usd": 0.000225
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "648a4be08dc98c3bd0da8555697f342145c698471d2b20b4522da8d4518d830f",
+    "n_pages": 5,
+    "n_chunks": 5,
+    "n_chars": 2362,
+    "pages_without_text": []
+  },
+  "request_id": "b5a1f3966168"
+}

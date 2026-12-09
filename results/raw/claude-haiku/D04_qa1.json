@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "Срок завершения работ по второму этапу модернизации складской системы перенесён с 30.05.2025 на 16.06.2025.",
+    "pages": [
+      1
+    ],
+    "quote": "срок завершения работ по второму этапу модернизации складской системы переносится с 30.05.2025 на 16.06.2025"
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "Срок завершения работ по второму этапу модернизации складской системы перенесён с 30.05.2025 на 16.06.2025.",
+      "pages": [
+        1
+      ],
+      "quote": "срок завершения работ по второму этапу модернизации складской системы переносится с 30.05.2025 на 16.06.2025",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "claude-cli:claude-haiku-5-5"
+  },
+  "timings": {
+    "extract": 0.0003,
+    "prepare": 0.0009,
+    "llm": 3.4983,
+    "validate_and_merge": 0.0002,
+    "total": 3.4998
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 5933,
+    "output_tokens": 108,
+    "api_retries": 0,
+    "cost_usd": 0.000647,
+    "cost_api_usd": 0.000135
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "abc52b6f1cc3547bd294e012a4a648ff47db3f30da29fc4dc4644ab76901ab5c",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 860,
+    "pages_without_text": []
+  },
+  "request_id": "cbf322c1004b"
+}

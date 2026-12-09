@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "result": {
+    "answer": "The requested new deadline is May 15, 2025.",
+    "pages": [
+      1
+    ],
+    "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025."
+  },
+  "errors": [],
+  "attempts": 1,
+  "warnings": [],
+  "note": "Сгенерировано AI, требует проверки человеком",
+  "reason": "",
+  "evidence": [
+    {
+      "item": "answer",
+      "text": "The requested new deadline is May 15, 2025.",
+      "pages": [
+        1
+      ],
+      "quote": "We therefore request that the deadline for the April analytics report be extended from April 30, 2025 to May 15, 2025.",
+      "quote_page": 1,
+      "quote_verified": true,
+      "support": 1.0,
+      "low_support": false
+    }
+  ],
+  "review_required": false,
+  "review_reasons": [],
+  "draft": null,
+  "versions": {
+    "app": "2.0.0",
+    "prompt": "p2.1",
+    "rules": "r2.0",
+    "validator": "v2.0",
+    "config": "e6595a2d6ab5",
+    "model": "codex-cli:gpt-6.2-astra"
+  },
+  "timings": {
+    "extract": 0.0001,
+    "prepare": 0.0004,
+    "llm": 8.445,
+    "validate_and_merge": 0.0002,
+    "total": 8.4458
+  },
+  "usage": {
+    "llm_calls": 1,
+    "input_tokens": 20661,
+    "output_tokens": 57,
+    "api_retries": 0,
+    "cost_usd": 0.167568,
+    "cost_api_usd": 0.006144
+  },
+  "rejected_attempts": [],
+  "cache_hit": false,
+  "mode": "qa_full",
+  "doc": {
+    "sha": "8221ed854e70b4750e30a5f9f34745b335a93eebf483eb819c0ab4324bcde0c2",
+    "n_pages": 1,
+    "n_chunks": 1,
+    "n_chars": 722,
+    "pages_without_text": []
+  },
+  "request_id": "6e17c97ce480"
+}
